@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hyperspectral Endmember Extraction for Lithological Mapping</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFBFB}
+a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
+h1,h2{font-family:'Source Serif 4',Georgia,serif}
+p,li,dl div{text-align:justify;hyphens:auto}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
+<header style="border-bottom: 1px solid #E3E7E8; background: #FFFFFF; position: relative; z-index: 20">
+<nav aria-label="Main" style="max-width: 980px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px">
+<a href="Main.dc.html#top" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 19px; color: #1B1F24; display: flex; align-items: center; gap: 10px"><img src="./assets/2e2462138c04cf66f65bdb0592c291b8.jpg" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: #E6ECED">Ravindu Rodrigo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; font-weight: 500">
+<div style="position: relative">
+<button type="button" onClick="{{toggleResearch}}" aria-expanded="{{researchExpanded}}" aria-controls="research-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Research <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{researchOpen}}" hint-placeholder-val="{{ false }}">
+<div id="research-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="PricingDrift.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="SmallData.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing from Small Data</a>
+<a href="Maintenance.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Aircraft Maintenance Planning from Supervisor Feedback</a>
+<a href="Mobility.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Human Mobility Patterns from GPS Traces</a>
+<a href="Hyperspectral.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Hyperspectral Endmember Extraction</a>
+<a href="Reviews.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="Main.dc.html#research" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All research</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#publications">Publications</a>
+<div style="position: relative">
+<button type="button" onClick="{{toggleEducation}}" aria-expanded="{{educationExpanded}}" aria-controls="education-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Education <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{educationOpen}}" hint-placeholder-val="{{ false }}">
+<div id="education-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="Purdue.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Ph.D. program, Purdue University</a>
+<a href="Kelaniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Master of Data Analytics, University of Kelaniya</a>
+<a href="Peradeniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">B.Sc. Engineering, University of Peradeniya</a>
+<a href="Main.dc.html#education" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All education</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#teaching">Teaching</a>
+<a href="Main.dc.html#awards">Awards</a>
+<a href="Life.dc.html">Beyond research</a>
+<a href="Main.dc.html#contact">Contact</a>
+<a href="[CV LINK]">CV</a>
+</div>
+</nav>
+</header>
+<main style="max-width: 920px; margin: 0 auto; padding: 0 24px">
+<p style="margin: 32px 0 0; font-size: 15px"><a href="Main.dc.html#research">← All research</a></p>
+<p style="margin: 28px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Conference paper · MERCon 2024 · Best Paper Award, Mining and Earth Resources Engineering track</p>
+<h1 style="margin: 0 0 24px; font-weight: 600; font-size: 38px; line-height: 1.2">Hyperspectral Endmember Extraction for Lithological Mapping</h1>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; padding: 20px 22px; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Broader areas</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Signal processing</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Remote sensing</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Methods</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">CyCU-Net (autoencoder network)</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">VCA</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">N-FINDR</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">PCA</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">ICA</span></div>
+</div>
+<h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 600">Overview</h2>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Background</h3>
+<p style="margin: 0 0 14px">A hyperspectral image records light in many spectral bands at every pixel. Different minerals and rocks reflect light differently, so each has its own spectral signature. Lithological mapping uses these signatures to identify and map minerals and rocks. It is useful in geology and mineral exploration.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The gap</h3>
+<p style="margin: 0 0 14px">Lithological mapping depends on endmembers, the pure spectral signatures of the materials in a scene. Extracting endmembers correctly is critical. It is also difficult, because of noise and spectral variation. Many extraction methods exist, and it was not clear which ones give reliable maps.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">What this project shows</h3>
+<p style="margin: 0 0 14px">We compared several endmember extraction methods for lithological mapping with hyperspectral images. The methods were CyCU-Net, VCA, N-FINDR, PCA and ICA. CyCU-Net is a deep-learning method, and the other four are classical methods.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main result</h3>
+<p style="margin: 0 0 14px">Combined approaches were effective. They produced accurate lithological maps that agreed with X-ray diffraction (XRD) results. The paper received the Best Paper Award in the Mining and Earth Resources Engineering track at MERCon 2024.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Terms used in the figures</h3>
+<dl style="margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px"><div><dt style="display: inline; font-weight: 600">Hyperspectral image: </dt><dd style="display: inline; margin: 0">An image that records the amount of light in many narrow spectral bands at every pixel.</dd></div><div><dt style="display: inline; font-weight: 600">Spectrum: </dt><dd style="display: inline; margin: 0">The amount of light a material reflects at each wavelength.</dd></div><div><dt style="display: inline; font-weight: 600">Endmember: </dt><dd style="display: inline; margin: 0">The pure spectral signature of a single material.</dd></div><div><dt style="display: inline; font-weight: 600">Unmixing: </dt><dd style="display: inline; margin: 0">Separating the spectrum of a pixel into endmembers and the amount of each.</dd></div><div><dt style="display: inline; font-weight: 600">CyCU-Net: </dt><dd style="display: inline; margin: 0">An autoencoder network for unmixing. An autoencoder is a neural network trained to rebuild its own input.</dd></div><div><dt style="display: inline; font-weight: 600">VCA and N-FINDR: </dt><dd style="display: inline; margin: 0">Two classical methods that find endmembers from the geometry of the data. VCA stands for vertex component analysis.</dd></div><div><dt style="display: inline; font-weight: 600">PCA and ICA: </dt><dd style="display: inline; margin: 0">Principal component analysis and independent component analysis. Both are classical methods that re-express data in a smaller set of components.</dd></div><div><dt style="display: inline; font-weight: 600">Lithological map: </dt><dd style="display: inline; margin: 0">A map that shows where each mineral or rock type appears.</dd></div></dl>
+<h2 style="margin: 24px 0 16px; font-size: 24px; font-weight: 600">Figures</h2>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Hyperspectral image</b>a full spectrum at every pixel</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Unmixing methods</b>CyCU-Net, VCA, N-FINDR, PCA, ICA</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Endmembers</b>the pure spectrum of each material</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Lithological map</b>where each mineral appears</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 1.</b> From a hyperspectral image to a mineral map.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The extracted endmembers are the building blocks of the mineral map.</span></figcaption>
+</figure>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Lithological maps</b>produced from the extracted endmembers</div><span style="flex: 0 0 auto; font-weight: 600; color: #4F7480">vs</span><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45; border: 2px solid #0E5A6B"><b style="font-weight: 600; display: block">XRD results</b>an independent laboratory check of which minerals are present</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 2.</b> How the maps were checked.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The maps from the combined approaches agreed with the XRD results.</span></figcaption>
+</figure>
+<h2 style="margin: 8px 0 12px; font-size: 24px; font-weight: 600">Publication</h2><p style="margin: 0 0 24px">Dammage, C., Ratnayake, K., <strong style="font-weight: 600">Rodrigo, R.</strong>, Godaliyadda, R., Ekanayake, P., &amp; Herath, V. Comparative Analysis of Endmember Extraction Methods for Lithological Mapping Using Hyperspectral Imaging. Moratuwa Engineering Research Conference (MERCon), 2024. <a href="https://doi.org/10.1109/MERCon63886.2024.10688782">doi:10.1109/MERCon63886.2024.10688782</a></p>
+<nav aria-label="More projects" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 24px 0 56px; border-top: 1px solid #E3E7E8; font-size: 15px">
+<a href="Mobility.dc.html" style="padding: 10px 0">← Human Mobility Patterns from GPS Traces</a>
+<a href="Reviews.dc.html" style="padding: 10px 0">Sentiment and Topic Analysis of Smartphone Reviews →</a>
+</nav>
+</main>
+<footer style="border-top: 1px solid #E3E7E8; padding: 20px 24px; text-align: center; font-size: 13px; color: #5B666B">© 2026 Ravindu Rodrigo</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2710}}'>
+class Component extends DCLogic {
+renderVals() {
+const m = (this.state && this.state.menu) || '';
+const t = (k) => () => this.setState({ menu: m === k ? '' : k });
+return { researchOpen: m === 'r', researchExpanded: m === 'r' ? 'true' : 'false', toggleResearch: t('r'), educationOpen: m === 'e', educationExpanded: m === 'e' ? 'true' : 'false', toggleEducation: t('e'), closeMenu: () => this.setState({ menu: '' }) };
+}
+}
+</script>
+</body>
+</html>

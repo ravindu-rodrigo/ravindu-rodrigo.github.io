@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aircraft Maintenance Planning from Supervisor Feedback</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFBFB}
+a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
+h1,h2{font-family:'Source Serif 4',Georgia,serif}
+p,li,dl div{text-align:justify;hyphens:auto}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
+<header style="border-bottom: 1px solid #E3E7E8; background: #FFFFFF; position: relative; z-index: 20">
+<nav aria-label="Main" style="max-width: 980px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px">
+<a href="Main.dc.html#top" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 19px; color: #1B1F24; display: flex; align-items: center; gap: 10px"><img src="./assets/2e2462138c04cf66f65bdb0592c291b8.jpg" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: #E6ECED">Ravindu Rodrigo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; font-weight: 500">
+<div style="position: relative">
+<button type="button" onClick="{{toggleResearch}}" aria-expanded="{{researchExpanded}}" aria-controls="research-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Research <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{researchOpen}}" hint-placeholder-val="{{ false }}">
+<div id="research-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="PricingDrift.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="SmallData.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing from Small Data</a>
+<a href="Maintenance.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Aircraft Maintenance Planning from Supervisor Feedback</a>
+<a href="Mobility.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Human Mobility Patterns from GPS Traces</a>
+<a href="Hyperspectral.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Hyperspectral Endmember Extraction</a>
+<a href="Reviews.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="Main.dc.html#research" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All research</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#publications">Publications</a>
+<div style="position: relative">
+<button type="button" onClick="{{toggleEducation}}" aria-expanded="{{educationExpanded}}" aria-controls="education-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Education <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{educationOpen}}" hint-placeholder-val="{{ false }}">
+<div id="education-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="Purdue.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Ph.D. program, Purdue University</a>
+<a href="Kelaniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Master of Data Analytics, University of Kelaniya</a>
+<a href="Peradeniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">B.Sc. Engineering, University of Peradeniya</a>
+<a href="Main.dc.html#education" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All education</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#teaching">Teaching</a>
+<a href="Main.dc.html#awards">Awards</a>
+<a href="Life.dc.html">Beyond research</a>
+<a href="Main.dc.html#contact">Contact</a>
+<a href="[CV LINK]">CV</a>
+</div>
+</nav>
+</header>
+<main style="max-width: 920px; margin: 0 auto; padding: 0 24px">
+<p style="margin: 32px 0 0; font-size: 15px"><a href="Main.dc.html#research">← All research</a></p>
+<p style="margin: 28px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Oct 2026 – present</p>
+<h1 style="margin: 0 0 24px; font-weight: 600; font-size: 38px; line-height: 1.2">Aircraft Maintenance Planning from Supervisor Feedback</h1>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; padding: 20px 22px; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Broader areas</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Methods</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Inverse optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Utility elicitation with maximum regret</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Version spaces</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Group testing</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Linear programming</span></div>
+</div>
+<h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 600">Overview</h2>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Background</h3>
+<p style="margin: 0 0 14px">Aircraft operate from a carrier in waves. A fixed window, called the deck cycle, separates the recovery of one wave from the launch of the next. Aircraft that have landed need maintenance inside the deck cycle. A maintenance plan says which tasks are done on which aircraft, and when.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The setting</h3>
+<p style="margin: 0 0 14px">A planner proposes maintenance plans, and a deck supervisor decides which plan is carried out. The supervisor knows which plans can be carried out and which plans are preferable. The supervisor cannot write this knowledge down as constraints and an objective. The supervisor can judge concrete plans. In each round, the planner shows a menu of plans. The supervisor rejects the plans that cannot be carried out and ranks the rest. Each round costs the supervisor effort and uses time from the deck cycle.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The gap</h3>
+<p style="margin: 0 0 14px">My earlier version of this problem fixed the objective and the form of every constraint in advance. Here neither the constraints nor the objective can be specified in advance. The planner starts from an umbrella formulation and must extract both from the supervisor's responses. The planner must also decide how many plans to show, which plans to show, and when to stop.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">What this project shows</h3>
+<p style="margin: 0 0 14px">Each response carries specific information. An accepted plan eliminates every candidate constraint that the plan violates. A rejected plan shows that the plan violates at least one active constraint. A ranking narrows the weights that the supervisor puts on the criteria. From this information, the planner can tell when asking again cannot help.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main results so far</h3>
+<p style="margin: 0 0 14px">After each round, every plan is certified feasible, certified infeasible, or undetermined. The stopping certificate says when to stop. If the maximum regret of stopping is no larger than the effort of one more round, then asking again cannot do better. The certificate needs no prior, and the planner does not need to pin down the supervisor's formulation. At the umbrella level, rankings say nothing about plans that were not shown, so the certificate is all or nothing. At the linear-value level, the maximum regret is computed with linear programs. The dynamic program for the menu size is stated but not solved, and no numerical study has been done yet.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Terms used in the figures</h3>
+<dl style="margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px"><div><dt style="display: inline; font-weight: 600">Menu: </dt><dd style="display: inline; margin: 0">The set of plans that the planner shows the supervisor in one round.</dd></div><div><dt style="display: inline; font-weight: 600">Criteria: </dt><dd style="display: inline; margin: 0">The measures by which a plan can be judged, such as the expected readiness of the fleet at launch.</dd></div><div><dt style="display: inline; font-weight: 600">Candidate constraint: </dt><dd style="display: inline; margin: 0">A constraint that the supervisor might apply. The planner lists many candidates because the planner does not know which ones matter.</dd></div><div><dt style="display: inline; font-weight: 600">Active constraint: </dt><dd style="display: inline; margin: 0">A candidate constraint that the supervisor really applies. A plan can be carried out only if the plan violates no active constraint.</dd></div><div><dt style="display: inline; font-weight: 600">Umbrella formulation: </dt><dd style="display: inline; margin: 0">The planner's deliberately wide starting list of candidate constraints and candidate criteria.</dd></div><div><dt style="display: inline; font-weight: 600">Weights: </dt><dd style="display: inline; margin: 0">At the linear-value level, the supervisor's value of a plan is a weighted sum of the criteria. The weights are unknown to the planner.</dd></div><div><dt style="display: inline; font-weight: 600">Certified feasible: </dt><dd style="display: inline; margin: 0">A plan that can be carried out under every formulation that agrees with the responses so far.</dd></div><div><dt style="display: inline; font-weight: 600">Certified infeasible: </dt><dd style="display: inline; margin: 0">A plan that cannot be carried out under any formulation that agrees with the responses so far.</dd></div><div><dt style="display: inline; font-weight: 600">Undetermined: </dt><dd style="display: inline; margin: 0">A plan that the responses so far do not settle either way.</dd></div><div><dt style="display: inline; font-weight: 600">Maximum regret of stopping: </dt><dd style="display: inline; margin: 0">The largest value the planner could be giving up by committing a plan now, over all formulations that agree with the responses.</dd></div><div><dt style="display: inline; font-weight: 600">Stopping certificate: </dt><dd style="display: inline; margin: 0">The condition under which stopping is safe: the maximum regret of stopping is no larger than the effort of one more round.</dd></div><div><dt style="display: inline; font-weight: 600">Prior: </dt><dd style="display: inline; margin: 0">A probability distribution that describes what the planner believes before asking.</dd></div></dl>
+<h2 style="margin: 24px 0 16px; font-size: 24px; font-weight: 600">Figures</h2>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Planner</b>shows a menu of plans</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supervisor</b>rejects the plans that cannot be carried out and ranks the rest</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Planner</b>eliminates candidate constraints and narrows the weights</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Planner</b>stops and commits a plan when the stopping certificate holds</div></div>
+<p style="margin: 12px 0 0; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; color: #3D474C"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M20 12 A8 8 0 1 1 17 5.8 M20 4 V9 H15"></path></svg>Otherwise the planner shows another menu. Each round costs the supervisor effort and uses time.</p>
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 1.</b> The planning loop.<br><span style="color: #0B4652; font-weight: 500">Takeaway: Each round of responses narrows down what the supervisor needs.</span></figcaption>
+</figure>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Certified feasible</b>Every candidate constraint that the plan violates has been eliminated.</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Certified infeasible</b>An earlier rejection already rules the plan out.</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Undetermined</b>The responses so far do not settle the plan.</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 2.</b> The three classes of plans after each round.<br><span style="color: #0B4652; font-weight: 500">Takeaway: Only an accepted plan can certify other plans as feasible.</span></figcaption>
+</figure>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Umbrella level</b>The value is an unknown function of the criteria. More of every criterion is never worse.</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Linear-value level</b>The value is a weighted sum of the criteria. The weights are unknown.</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Bayesian level</b>The planner also holds a prior on the active constraints and the weights.</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Full-information level</b>The planner knows the active constraints and the weights.</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 3.</b> The hierarchy of what the planner knows.<br><span style="color: #0B4652; font-weight: 500">Takeaway: Each level adds one piece of knowledge, and the supervisor is the same on every level.</span></figcaption>
+</figure>
+
+<nav aria-label="More projects" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 24px 0 56px; border-top: 1px solid #E3E7E8; font-size: 15px">
+<a href="SmallData.dc.html" style="padding: 10px 0">← Sequential Pricing from Small Data</a>
+<a href="Mobility.dc.html" style="padding: 10px 0">Human Mobility Patterns from GPS Traces →</a>
+</nav>
+</main>
+<footer style="border-top: 1px solid #E3E7E8; padding: 20px 24px; text-align: center; font-size: 13px; color: #5B666B">© 2026 Ravindu Rodrigo</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3260}}'>
+class Component extends DCLogic {
+renderVals() {
+const m = (this.state && this.state.menu) || '';
+const t = (k) => () => this.setState({ menu: m === k ? '' : k });
+return { researchOpen: m === 'r', researchExpanded: m === 'r' ? 'true' : 'false', toggleResearch: t('r'), educationOpen: m === 'e', educationExpanded: m === 'e' ? 'true' : 'false', toggleEducation: t('e'), closeMenu: () => this.setState({ menu: '' }) };
+}
+}
+</script>
+</body>
+</html>

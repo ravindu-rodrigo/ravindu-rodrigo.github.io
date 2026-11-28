@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sequential Pricing Decisions Under Drifting Buyer Behavior</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFBFB}
+a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
+h1,h2{font-family:'Source Serif 4',Georgia,serif}
+p,li,dl div{text-align:justify;hyphens:auto}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
+<header style="border-bottom: 1px solid #E3E7E8; background: #FFFFFF; position: relative; z-index: 20">
+<nav aria-label="Main" style="max-width: 980px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px">
+<a href="Main.dc.html#top" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 19px; color: #1B1F24; display: flex; align-items: center; gap: 10px"><img src="./assets/2e2462138c04cf66f65bdb0592c291b8.jpg" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: #E6ECED">Ravindu Rodrigo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; font-weight: 500">
+<div style="position: relative">
+<button type="button" onClick="{{toggleResearch}}" aria-expanded="{{researchExpanded}}" aria-controls="research-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Research <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{researchOpen}}" hint-placeholder-val="{{ false }}">
+<div id="research-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="PricingDrift.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="SmallData.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing from Small Data</a>
+<a href="Maintenance.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Aircraft Maintenance Planning from Supervisor Feedback</a>
+<a href="Mobility.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Human Mobility Patterns from GPS Traces</a>
+<a href="Hyperspectral.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Hyperspectral Endmember Extraction</a>
+<a href="Reviews.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="Main.dc.html#research" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All research</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#publications">Publications</a>
+<div style="position: relative">
+<button type="button" onClick="{{toggleEducation}}" aria-expanded="{{educationExpanded}}" aria-controls="education-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Education <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{educationOpen}}" hint-placeholder-val="{{ false }}">
+<div id="education-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="Purdue.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Ph.D. program, Purdue University</a>
+<a href="Kelaniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Master of Data Analytics, University of Kelaniya</a>
+<a href="Peradeniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">B.Sc. Engineering, University of Peradeniya</a>
+<a href="Main.dc.html#education" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All education</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#teaching">Teaching</a>
+<a href="Main.dc.html#awards">Awards</a>
+<a href="Life.dc.html">Beyond research</a>
+<a href="Main.dc.html#contact">Contact</a>
+<a href="[CV LINK]">CV</a>
+</div>
+</nav>
+</header>
+<main style="max-width: 920px; margin: 0 auto; padding: 0 24px">
+<p style="margin: 32px 0 0; font-size: 15px"><a href="Main.dc.html#research">← All research</a></p>
+<p style="margin: 28px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main research · with Prof. William Haskell · Purdue University · May 2026 – present</p>
+<h1 style="margin: 0 0 24px; font-weight: 600; font-size: 38px; line-height: 1.2">Sequential Pricing Decisions Under Drifting Buyer Behavior</h1>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; padding: 20px 22px; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Broader areas</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Online learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Stochastic optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Methods</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Non-stationary multi-armed bandits</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Bandit-over-bandit tuning (EXP3)</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Change detection with restarts</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Regret analysis</span></div>
+</div>
+<h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 600">Overview</h2>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Background</h3>
+<p style="margin: 0 0 14px">Suppliers set prices for their retailers again and again. A retailer's orders depend on what the retailer currently believes about demand, and those beliefs keep changing. A supplier who learns from past orders is therefore learning about a moving target.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The setting</h3>
+<p style="margin: 0 0 14px">In the model, the supplier posts a wholesale price each period and the retailer places an order. The retailer is not strategic. Each order is the best quantity under the retailer's current demand estimate. The supplier sees only its own prices and the orders that come back. It never sees the demand or the retailer's estimates.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The gap</h3>
+<p style="margin: 0 0 14px">Zhao, Zhu and Haskell (2026) give a pricing policy with a strong guarantee for this setting. However, their policy must be tuned with the total drift in the retailer's estimates. A real supplier does not know this number. Without it, their guarantee holds only when the total drift grows more slowly than the square root of T, where T is the number of periods.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">What this project shows</h3>
+<p style="margin: 0 0 14px">The supplier does not need to know the drift. I wrap their policy in a bandit-over-bandit layer, following Cheung, Simchi-Levi and Zhu (2022). The outer layer learns the tuning from the supplier's profits alone.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main result</h3>
+<p style="margin: 0 0 14px">The main result is a regret bound. Regret is the profit lost against the best price in each period. The bound equals the known-drift rate plus one extra term of order T^(3/4). The guarantee now holds whenever the total drift grows more slowly than T.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Terms used in the figures</h3>
+<dl style="margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px"><div><dt style="display: inline; font-weight: 600">Wholesale price: </dt><dd style="display: inline; margin: 0">The price per unit that the supplier charges the retailer.</dd></div><div><dt style="display: inline; font-weight: 600">Order: </dt><dd style="display: inline; margin: 0">The quantity that the retailer buys from the supplier in one period.</dd></div><div><dt style="display: inline; font-weight: 600">Demand estimate: </dt><dd style="display: inline; margin: 0">The retailer's current belief about the demand distribution, built from past demand.</dd></div><div><dt style="display: inline; font-weight: 600">Drift: </dt><dd style="display: inline; margin: 0">The total change in the retailer's demand estimates over all periods.</dd></div><div><dt style="display: inline; font-weight: 600">Block: </dt><dd style="display: inline; margin: 0">A fixed run of consecutive periods. The algorithm splits the whole horizon into blocks of equal length.</dd></div><div><dt style="display: inline; font-weight: 600">Adversarial bandit (EXP3): </dt><dd style="display: inline; margin: 0">An algorithm that repeatedly picks one option from a short list and learns from the reward of the option it picked. It makes no assumption about how the rewards change.</dd></div><div><dt style="display: inline; font-weight: 600">Trial prices: </dt><dd style="display: inline; margin: 0">The evenly spaced prices that the inner policy tests when it starts exploring. More trial prices give a finer search, but exploring them costs more.</dd></div><div><dt style="display: inline; font-weight: 600">Change-detecting pricing policy: </dt><dd style="display: inline; margin: 0">The policy of Zhao, Zhu and Haskell (2026). It explores, then mostly plays the best price it found, and restarts when its tests detect a change in the retailer's behavior.</dd></div><div><dt style="display: inline; font-weight: 600">Fresh copy: </dt><dd style="display: inline; margin: 0">The inner policy starts again from scratch at the beginning of each block.</dd></div></dl>
+<h2 style="margin: 24px 0 16px; font-size: 24px; font-weight: 600">Figures</h2>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>posts a wholesale price</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Retailer</b>orders the best quantity under its current demand estimate</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>sees only the order, not the demand</div></div>
+<p style="margin: 12px 0 0; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; color: #3D474C"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M20 12 A8 8 0 1 1 17 5.8 M20 4 V9 H15"></path></svg>Repeats every period. The retailer's estimates drift by a total amount that the supplier does not know.</p>
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 1.</b> The pricing loop between the supplier and the learning retailer.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The supplier learns from orders alone while the retailer itself keeps changing.</span></figcaption>
+</figure>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 520px; margin: 0 auto"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45; flex: none"><b style="font-weight: 600; display: block">Outer layer</b>Before each block of periods, an adversarial bandit (EXP3) picks how many trial prices the inner policy will explore.</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="align-self: center; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M12 4 V19 M7 14 L12 19 L17 14"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45; flex: none"><b style="font-weight: 600; display: block">Inner policy</b>A fresh copy of the change-detecting pricing policy sets the prices within the block, using that number of trial prices.</div></div>
+<p style="margin: 12px 0 0; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; color: #3D474C"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M20 12 A8 8 0 1 1 17 5.8 M20 4 V9 H15"></path></svg>The profit earned in each block is fed back to the outer layer.</p>
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 2.</b> The bandit-over-bandit structure of the algorithm.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The outer layer tunes the inner policy, so the supplier never needs to know the drift in advance.</span></figcaption>
+</figure>
+
+<nav aria-label="More projects" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 24px 0 56px; border-top: 1px solid #E3E7E8; font-size: 15px">
+<a href="Reviews.dc.html" style="padding: 10px 0">← Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="SmallData.dc.html" style="padding: 10px 0">Sequential Pricing from Small Data →</a>
+</nav>
+</main>
+<footer style="border-top: 1px solid #E3E7E8; padding: 20px 24px; text-align: center; font-size: 13px; color: #5B666B">© 2026 Ravindu Rodrigo</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2745}}'>
+class Component extends DCLogic {
+renderVals() {
+const m = (this.state && this.state.menu) || '';
+const t = (k) => () => this.setState({ menu: m === k ? '' : k });
+return { researchOpen: m === 'r', researchExpanded: m === 'r' ? 'true' : 'false', toggleResearch: t('r'), educationOpen: m === 'e', educationExpanded: m === 'e' ? 'true' : 'false', toggleEducation: t('e'), closeMenu: () => this.setState({ menu: '' }) };
+}
+}
+</script>
+</body>
+</html>

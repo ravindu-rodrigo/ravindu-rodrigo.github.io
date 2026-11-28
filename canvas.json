@@ -1,0 +1,118 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 3200,
+      "title": "Home page",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "PricingDrift.dc.html",
+      "x": 1360,
+      "y": 0,
+      "w": 1280,
+      "h": 2745,
+      "title": "Sequential Pricing Under Drifting Buyer Behavior",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "SmallData.dc.html",
+      "x": 2720,
+      "y": 0,
+      "w": 1280,
+      "h": 3080,
+      "title": "Sequential Pricing from Small Data",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Maintenance.dc.html",
+      "x": 4080,
+      "y": 0,
+      "w": 1280,
+      "h": 3260,
+      "title": "Aircraft Maintenance Planning from Supervisor Feedback",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Mobility.dc.html",
+      "x": 1360,
+      "y": 3500,
+      "w": 1280,
+      "h": 2775,
+      "title": "Human Mobility Patterns from GPS Traces",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Hyperspectral.dc.html",
+      "x": 2720,
+      "y": 3500,
+      "w": 1280,
+      "h": 2710,
+      "title": "Hyperspectral Endmember Extraction",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Reviews.dc.html",
+      "x": 4080,
+      "y": 3500,
+      "w": 1280,
+      "h": 2275,
+      "title": "Sentiment and Topic Analysis of Smartphone Reviews",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Purdue.dc.html",
+      "x": 1360,
+      "y": 6500,
+      "w": 1280,
+      "h": 2550,
+      "title": "Ph.D. program, Purdue University",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Kelaniya.dc.html",
+      "x": 2720,
+      "y": 6500,
+      "w": 1280,
+      "h": 2370,
+      "title": "Master of Data Analytics, University of Kelaniya",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Peradeniya.dc.html",
+      "x": 4080,
+      "y": 6500,
+      "w": 1280,
+      "h": 2400,
+      "title": "B.Sc. Engineering, University of Peradeniya",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Life.dc.html",
+      "x": 0,
+      "y": 3320,
+      "w": 1280,
+      "h": 1250,
+      "title": "Beyond research",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  ],
+  "launch": {
+    "view": "focused",
+    "file": "Main.dc.html"
+  }
+}

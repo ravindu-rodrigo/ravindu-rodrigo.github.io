@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ph.D. Program in Supply Chain and Operations Management</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFBFB}
+a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
+h1,h2{font-family:'Source Serif 4',Georgia,serif}
+p,li,dl div{text-align:justify;hyphens:auto}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
+<header style="border-bottom: 1px solid #E3E7E8; background: #FFFFFF; position: relative; z-index: 20">
+<nav aria-label="Main" style="max-width: 980px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px">
+<a href="Main.dc.html#top" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 19px; color: #1B1F24; display: flex; align-items: center; gap: 10px"><img src="./assets/2e2462138c04cf66f65bdb0592c291b8.jpg" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: #E6ECED">Ravindu Rodrigo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; font-weight: 500">
+<div style="position: relative">
+<button type="button" onClick="{{toggleResearch}}" aria-expanded="{{researchExpanded}}" aria-controls="research-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Research <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{researchOpen}}" hint-placeholder-val="{{ false }}">
+<div id="research-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="PricingDrift.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="SmallData.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing from Small Data</a>
+<a href="Maintenance.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Aircraft Maintenance Planning from Supervisor Feedback</a>
+<a href="Mobility.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Human Mobility Patterns from GPS Traces</a>
+<a href="Hyperspectral.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Hyperspectral Endmember Extraction</a>
+<a href="Reviews.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="Main.dc.html#research" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All research</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#publications">Publications</a>
+<div style="position: relative">
+<button type="button" onClick="{{toggleEducation}}" aria-expanded="{{educationExpanded}}" aria-controls="education-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Education <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{educationOpen}}" hint-placeholder-val="{{ false }}">
+<div id="education-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="Purdue.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Ph.D. program, Purdue University</a>
+<a href="Kelaniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Master of Data Analytics, University of Kelaniya</a>
+<a href="Peradeniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">B.Sc. Engineering, University of Peradeniya</a>
+<a href="Main.dc.html#education" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All education</a>
+</div>
+</sc-if>
+</div>
+<a href="Main.dc.html#teaching">Teaching</a>
+<a href="Main.dc.html#awards">Awards</a>
+<a href="Life.dc.html">Beyond research</a>
+<a href="Main.dc.html#contact">Contact</a>
+<a href="[CV LINK]">CV</a>
+</div>
+</nav>
+</header>
+<main style="max-width: 920px; margin: 0 auto; padding: 0 24px 56px">
+<p style="margin: 32px 0 0; font-size: 15px"><a href="Main.dc.html#education">← All education</a></p>
+<p style="margin: 28px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Aug 2025 – present</p>
+<h1 style="margin: 0 0 8px; font-weight: 600; font-size: 36px; line-height: 1.2">Ph.D. Program in Supply Chain and Operations Management</h1>
+<p style="margin: 0 0 4px; font-size: 18px">Purdue University, Mitchell E. Daniels, Jr. School of Business · West Lafayette, Indiana, USA</p>
+<p style="margin: 0; color: #3D474C">Advisor: Prof. William Haskell</p>
+<h2 style="margin: 40px 0 16px; font-size: 24px; font-weight: 600">Courses</h2>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 16px 20px">
+<p style="margin: 0 0 4px; font-weight: 600">ECON 60600 Microeconomics I</p>
+<p style="margin: 0; color: #3D474C">Graduate microeconomic theory: choice under uncertainty, lotteries and risk aversion, production theory and profit maximization.</p>
+
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 16px 20px">
+<p style="margin: 0 0 4px; font-weight: 600">ECON 60700 Microeconomics II</p>
+<p style="margin: 0; color: #3D474C">Game theory: strategic-form games, pure- and mixed-strategy Nash equilibria, extensive-form games and repeated games.</p>
+
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 16px 20px">
+<p style="margin: 0 0 4px; font-weight: 600">MA 53200 Elements of Stochastic Processes</p>
+<p style="margin: 0; color: #3D474C">Discrete-time Markov chains: absorption, communicating classes and stationary distributions, plus generating random variables.</p>
+
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 16px 20px">
+<p style="margin: 0 0 4px; font-weight: 600">MGMT 69000AD Doctoral Topics in Stochastic Modeling</p>
+<p style="margin: 0; color: #3D474C">Stochastic models of service and manufacturing systems: Markov chains and the M/M/1, G/M/1 and M/G/1 queues, phase-type and matrix-analytic methods, fluid, diffusion and Stein's-method approximations, renewal theory, G/G/1 bounds, departure processes and finite-capacity queues, with hospital and factory examples.</p>
+
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 16px 20px">
+<p style="margin: 0 0 4px; font-weight: 600">STAT 59800CPR Stochastic Optimization for Data Science and Machine Learning</p>
+<p style="margin: 0; color: #3D474C">Stochastic gradient methods, sample average approximation, duality, proximal methods and Markov decision processes.</p>
+
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 16px 20px">
+<p style="margin: 0 0 4px; font-weight: 600">Optimization for Operations Management (first-year Ph.D. core)</p>
+<p style="margin: 0; color: #3D474C">Convexity and Fenchel duality, Lagrangian duality, Farkas' lemma and KKT conditions, and linear, convex quadratic and second-order cone programming.</p>
+
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 16px 20px">
+<p style="margin: 0 0 4px; font-weight: 600">SCOM 69000AD Doctoral Topics in Stochastic Modeling (Operational Data Analytics)</p>
+<p style="margin: 0; color: #3D474C">Operational data analytics: bottom-up and top-down modeling, decision rules, sample average approximation and regularization.</p>
+
+</div>
+</div>
+<h2 style="margin: 40px 0 16px; font-size: 24px; font-weight: 600">Projects</h2>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main research · with Prof. William Haskell · Purdue University · May 2026 – present</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="PricingDrift.dc.html" style="color: #1B1F24">Sequential Pricing Decisions Under Drifting Buyer Behavior</a></h3>
+<p style="margin: 0 0 14px">A supplier has to keep pricing for a retailer whose behavior drifts over time. This project wraps an existing pricing policy in a self-tuning layer, so the supplier no longer needs to know how much the retailer drifts.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Online learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Stochastic optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
+<a href="PricingDrift.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Sep 2026 – present</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="SmallData.dc.html" style="color: #1B1F24">Sequential Pricing Decisions from Small Data</a></h3>
+<p style="margin: 0 0 14px">The same pricing problem, now with a retailer who orders from only a few demand observations. This project studies what the supplier can learn from the growth of the orders, and judges pricing policies over a short horizon.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Statistical decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data-driven optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Applied probability</span></div>
+<a href="SmallData.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Oct 2026 – present</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="Maintenance.dc.html" style="color: #1B1F24">Aircraft Maintenance Planning from Supervisor Feedback</a></h3>
+<p style="margin: 0 0 14px">On a carrier deck, a supervisor knows which maintenance plans work but cannot write that knowledge down. This project designs a planner that learns it from the plans the supervisor rejects and ranks, and that knows when to stop asking.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
+<a href="Maintenance.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+</div>
+</main>
+<footer style="border-top: 1px solid #E3E7E8; padding: 20px 24px; text-align: center; font-size: 13px; color: #5B666B">© 2026 Ravindu Rodrigo</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2550}}'>
+class Component extends DCLogic {
+renderVals() {
+const m = (this.state && this.state.menu) || '';
+const t = (k) => () => this.setState({ menu: m === k ? '' : k });
+return { researchOpen: m === 'r', researchExpanded: m === 'r' ? 'true' : 'false', toggleResearch: t('r'), educationOpen: m === 'e', educationExpanded: m === 'e' ? 'true' : 'false', toggleEducation: t('e'), closeMenu: () => this.setState({ menu: '' }) };
+}
+}
+</script>
+</body>
+</html>

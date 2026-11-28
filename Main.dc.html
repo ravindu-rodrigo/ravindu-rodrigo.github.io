@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ravindu Rodrigo</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFBFB}
+a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
+h2{font-family:'Source Serif 4',Georgia,serif}
+p,li{text-align:justify;hyphens:auto}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
+
+<header style="border-bottom: 1px solid #E3E7E8; background: #FFFFFF; position: relative; z-index: 20">
+<nav aria-label="Main" style="max-width: 980px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px">
+<a href="#top" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 19px; color: #1B1F24; display: flex; align-items: center; gap: 10px">Ravindu Rodrigo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; font-weight: 500">
+<div style="position: relative">
+<button type="button" onClick="{{toggleResearch}}" aria-expanded="{{researchExpanded}}" aria-controls="research-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Research <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{researchOpen}}" hint-placeholder-val="{{ false }}">
+<div id="research-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="PricingDrift.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="SmallData.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing from Small Data</a>
+<a href="Maintenance.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Aircraft Maintenance Planning from Supervisor Feedback</a>
+<a href="Mobility.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Human Mobility Patterns from GPS Traces</a>
+<a href="Hyperspectral.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Hyperspectral Endmember Extraction</a>
+<a href="Reviews.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="#research" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All research</a>
+</div>
+</sc-if>
+</div>
+<a href="#publications">Publications</a>
+<div style="position: relative">
+<button type="button" onClick="{{toggleEducation}}" aria-expanded="{{educationExpanded}}" aria-controls="education-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Education <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<sc-if value="{{educationOpen}}" hint-placeholder-val="{{ false }}">
+<div id="education-menu" style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="Purdue.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Ph.D. program, Purdue University</a>
+<a href="Kelaniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Master of Data Analytics, University of Kelaniya</a>
+<a href="Peradeniya.dc.html" onClick="{{closeMenu}}" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">B.Sc. Engineering, University of Peradeniya</a>
+<a href="#education" onClick="{{closeMenu}}" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All education</a>
+</div>
+</sc-if>
+</div>
+<a href="#teaching">Teaching</a>
+<a href="#awards">Awards</a>
+<a href="Life.dc.html">Beyond research</a>
+<a href="#contact">Contact</a>
+<a href="[CV LINK]">CV</a>
+</div>
+</nav>
+</header>
+
+<main id="top" style="max-width: 920px; margin: 0 auto; padding: 0 24px">
+
+<section style="padding: 64px 0 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<img src="./assets/2e2462138c04cf66f65bdb0592c291b8.jpg" alt="Portrait of Ravindu Rodrigo" style="width: 168px; height: 168px; border-radius: 50%; object-fit: cover; object-position: 50% 40%; flex-shrink: 0; background: #E6ECED">
+<div style="flex: 999 1 420px; min-width: 0">
+<h1 style="margin: 0 0 6px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 44px; line-height: 1.15">Ravindu Rodrigo</h1>
+<p style="margin: 0 0 20px; font-size: 18px; color: #3D474C">Operations research · Stochastic optimization · Machine learning · Applied probability · Game theory</p>
+<p style="margin: 0 0 14px">Ravindu enjoys problems where mathematical modeling meets real decisions. He is interested in operations research, stochastic optimization, machine learning, applied probability and game theory, and in the many places where these fields can be put to work. So far he has applied them to pricing in supply chains, maintenance planning, human mobility patterns and hyperspectral imaging.</p>
+<p style="margin: 0 0 22px">He joined the Ph.D. program in Supply Chain and Operations Management at Purdue University's Daniels School of Business in August 2025, where he is advised by Prof. William Haskell. He is now applying to PhD programs for Fall 2027, in search of new research interests to explore. Before Purdue, he earned a B.Sc. in Electrical and Electronic Engineering from the University of Peradeniya and a Master of Data Analytics from the University of Kelaniya, Sri Lanka.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 15px; font-weight: 500">
+<a href="[CV LINK]" style="padding: 10px 18px; border-radius: 6px; background: #0E5A6B; color: #FFFFFF; min-height: 24px">Download CV</a>
+<a href="mailto:rodrigoravindu@gmail.com" style="padding: 10px 18px; border-radius: 6px; border: 1px solid #C9D2D4; min-height: 24px">Email</a>
+<a href="https://www.linkedin.com/in/ravindu-rodrigo/" style="padding: 10px 18px; border-radius: 6px; border: 1px solid #C9D2D4; min-height: 24px">LinkedIn</a>
+</div>
+</div>
+</section>
+
+<section id="research" style="padding: 40px 0; border-top: 1px solid #E3E7E8">
+<h2 style="margin: 0 0 24px; font-size: 28px; font-weight: 600">Research</h2>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main research · with Prof. William Haskell · Purdue University · May 2026 – present</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="PricingDrift.dc.html" style="color: #1B1F24">Sequential Pricing Decisions Under Drifting Buyer Behavior</a></h3>
+<p style="margin: 0 0 14px">A supplier has to keep pricing for a retailer whose behavior drifts over time. This project wraps an existing pricing policy in a self-tuning layer, so the supplier no longer needs to know how much the retailer drifts.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Online learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Stochastic optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
+<a href="PricingDrift.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Sep 2026 – present</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="SmallData.dc.html" style="color: #1B1F24">Sequential Pricing Decisions from Small Data</a></h3>
+<p style="margin: 0 0 14px">The same pricing problem, now with a retailer who orders from only a few demand observations. This project studies what the supplier can learn from the growth of the orders, and judges pricing policies over a short horizon.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Statistical decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data-driven optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Applied probability</span></div>
+<a href="SmallData.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Oct 2026 – present</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="Maintenance.dc.html" style="color: #1B1F24">Aircraft Maintenance Planning from Supervisor Feedback</a></h3>
+<p style="margin: 0 0 14px">On a carrier deck, a supervisor knows which maintenance plans work but cannot write that knowledge down. This project designs a planner that learns it from the plans the supervisor rejects and ranks, and that knows when to stop asking.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
+<a href="Maintenance.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Conference paper · ICAC 2024 · University of Peradeniya</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="Mobility.dc.html" style="color: #1B1F24">Human Mobility Patterns from GPS Traces</a></h3>
+<p style="margin: 0 0 14px">This study reads daily routines from the GPS traces of 100 people in Kandy, Sri Lanka, to make agent-based models more realistic.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Unsupervised machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Spatial data analysis</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Agent-based modelling</span></div>
+<a href="Mobility.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Conference paper · MERCon 2024 · Best Paper Award, Mining and Earth Resources Engineering track</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="Hyperspectral.dc.html" style="color: #1B1F24">Hyperspectral Endmember Extraction for Lithological Mapping</a></h3>
+<p style="margin: 0 0 14px">This study compares deep-learning and classical methods for extracting endmembers from hyperspectral images, and checks the resulting mineral maps against XRD results.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Signal processing</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Remote sensing</span></div>
+<a href="Hyperspectral.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+
+<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project, Text Analytics · University of Kelaniya · Jan 2025 – Apr 2025</p>
+<h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="Reviews.dc.html" style="color: #1B1F24">Sentiment and Topic Analysis of Smartphone Reviews</a></h3>
+<p style="margin: 0 0 14px">This project analyzes more than 165,000 smartphone reviews to see how buyers feel about individual features, such as battery life, camera and price.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Natural language processing</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data analytics</span></div>
+<a href="Reviews.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+</article>
+</div>
+</section>
+
+<section id="publications" style="padding: 40px 0; border-top: 1px solid #E3E7E8">
+<h2 style="margin: 0 0 20px; font-size: 28px; font-weight: 600">Publications</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 16px">
+<li>Dammage, C., Ratnayake, K., <strong style="font-weight: 600">Rodrigo, R.</strong>, Godaliyadda, R., Ekanayake, P., &amp; Herath, V. Comparative Analysis of Endmember Extraction Methods for Lithological Mapping Using Hyperspectral Imaging. <em>Moratuwa Engineering Research Conference (MERCon)</em>, 2024. <a href="https://doi.org/10.1109/MERCon63886.2024.10688782">doi:10.1109/MERCon63886.2024.10688782</a><br><span style="color: #3D474C">Best Paper Award, Mining and Earth Resources Engineering track.</span></li>
+<li>Thennakoon, P., <strong style="font-weight: 600">Rodrigo, R.</strong>, Jayasooriya, K., Ragulakaran, T., Godaliyadda, R., Herath, V., Ekanayake, M. P., &amp; Ekanayake, J. Unveiling Motion Patterns Through Unsupervised Clustering. <em>International Conference on Advancements in Computing (ICAC)</em>, 2024. <a href="https://doi.org/10.1109/ICAC64487.2024.10851006">doi:10.1109/ICAC64487.2024.10851006</a></li>
+</ul>
+</section>
+
+<section id="education" style="padding: 40px 0; border-top: 1px solid #E3E7E8">
+<h2 style="margin: 0 0 20px; font-size: 28px; font-weight: 600">Education</h2>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><div><strong style="font-weight: 600">Purdue University, Mitchell E. Daniels, Jr. School of Business</strong><br><span style="color: #3D474C">Ph.D. Program in Supply Chain and Operations Management</span><br><a href="Purdue.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Courses and projects →</a></div><span style="color: #5B666B">Aug 2025 – present</span></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><div><strong style="font-weight: 600">University of Kelaniya</strong><br><span style="color: #3D474C">Master of Data Analytics</span><br><a href="Kelaniya.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Courses and projects →</a></div><span style="color: #5B666B">Mar 2024 – Jun 2025</span></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><div><strong style="font-weight: 600">University of Peradeniya</strong><br><span style="color: #3D474C">B.Sc. Engineering (Honours), Electrical &amp; Electronic Engineering</span><br><a href="Peradeniya.dc.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Courses and projects →</a></div><span style="color: #5B666B">2019 – 2023</span></div>
+</div>
+</section>
+
+<section id="teaching" style="padding: 40px 0; border-top: 1px solid #E3E7E8">
+<h2 style="margin: 0 0 20px; font-size: 28px; font-weight: 600">Teaching</h2>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><div><strong style="font-weight: 600">Graduate Teaching Assistant</strong>, Daniels School of Business, Purdue University<br><span style="color: #3D474C">Instructor: Prof. Elcin Gunay</span></div><span style="color: #5B666B">Fall 2026</span></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><div><strong style="font-weight: 600">Teaching Assistant</strong>, Dept. of Manufacturing &amp; Industrial Engineering, University of Peradeniya</div><span style="color: #5B666B">Jan 2024 – Jun 2025</span></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px"><div><strong style="font-weight: 600">Online Maths Tutor</strong>, Third Space Global</div><span style="color: #5B666B">Oct 2023 – Jan 2025</span></div>
+</div>
+</section>
+
+<section id="awards" style="padding: 40px 0; border-top: 1px solid #E3E7E8">
+<h2 style="margin: 0 0 20px; font-size: 28px; font-weight: 600">Awards and Honours</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px">
+<li>Best Paper Award, Mining and Earth Resources Engineering track, MERCon 2024</li>
+<li>W.P. Jayasekara Prize for the Best Student Project in Electrical &amp; Electronic Engineering, University of Peradeniya</li>
+<li>Best Young Leader of AIESEC in University of Peradeniya, term 20.21</li>
+<li>University of Peradeniya Full Colors for Soccer, 2023 (Half Colors, 2022)</li>
+</ul>
+</section>
+
+<section id="contact" style="padding: 40px 0 64px; border-top: 1px solid #E3E7E8">
+<h2 style="margin: 0 0 12px; font-size: 28px; font-weight: 600">Contact</h2>
+<p style="margin: 0 0 6px">Email: <a href="mailto:rodrigoravindu@gmail.com">rodrigoravindu@gmail.com</a></p>
+<p style="margin: 0">LinkedIn: <a href="https://www.linkedin.com/in/ravindu-rodrigo/">linkedin.com/in/ravindu-rodrigo</a></p>
+</section>
+
+</main>
+
+<footer style="border-top: 1px solid #E3E7E8; padding: 20px 24px; text-align: center; font-size: 13px; color: #5B666B">© 2026 Ravindu Rodrigo</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3200}}'>
+class Component extends DCLogic {
+renderVals() {
+const m = (this.state && this.state.menu) || '';
+const t = (k) => () => this.setState({ menu: m === k ? '' : k });
+return { researchOpen: m === 'r', researchExpanded: m === 'r' ? 'true' : 'false', toggleResearch: t('r'), educationOpen: m === 'e', educationExpanded: m === 'e' ? 'true' : 'false', toggleEducation: t('e'), closeMenu: () => this.setState({ menu: '' }) };
+}
+}
+</script>
+</body>
+</html>
