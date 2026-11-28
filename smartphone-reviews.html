@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentiment and Topic Analysis of Smartphone Reviews | Ravindu Rodrigo</title>
+<meta name="description" content="Ravindu Rodrigo: operations research, stochastic optimization, machine learning, applied probability and game theory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFBFB}
+a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
+h1,h2{font-family:'Source Serif 4',Georgia,serif}
+p,li,dl div{text-align:justify;hyphens:auto}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
+<header style="border-bottom: 1px solid #E3E7E8; background: #FFFFFF; position: relative; z-index: 20">
+<nav aria-label="Main" style="max-width: 980px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px">
+<a href="index.html#top" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 19px; color: #1B1F24; display: flex; align-items: center; gap: 10px"><img src="assets/headshot.jpg" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: #E6ECED">Ravindu Rodrigo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; font-weight: 500">
+<div style="position: relative">
+<button type="button" data-menu="research-menu" aria-expanded="false" aria-controls="research-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Research <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<div id="research-menu" hidden style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="pricing-under-drift.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="pricing-from-small-data.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing from Small Data</a>
+<a href="aircraft-maintenance.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Aircraft Maintenance Planning from Supervisor Feedback</a>
+<a href="human-mobility.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Human Mobility Patterns from GPS Traces</a>
+<a href="hyperspectral.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Hyperspectral Endmember Extraction</a>
+<a href="smartphone-reviews.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="index.html#research" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All research</a>
+</div>
+
+</div>
+<a href="index.html#publications">Publications</a>
+<div style="position: relative">
+<button type="button" data-menu="education-menu" aria-expanded="false" aria-controls="education-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Education <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<div id="education-menu" hidden style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="purdue-phd.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Ph.D. program, Purdue University</a>
+<a href="kelaniya-masters.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Master of Data Analytics, University of Kelaniya</a>
+<a href="peradeniya-bsc.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">B.Sc. Engineering, University of Peradeniya</a>
+<a href="index.html#education" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All education</a>
+</div>
+
+</div>
+<a href="index.html#teaching">Teaching</a>
+<a href="index.html#awards">Awards</a>
+<a href="beyond-research.html">Beyond research</a>
+<a href="index.html#contact">Contact</a>
+<a href="assets/CV_Ravindu_Rodrigo.pdf" target="_blank" rel="noopener">CV</a>
+</div>
+</nav>
+</header>
+<main style="max-width: 920px; margin: 0 auto; padding: 0 24px">
+<p style="margin: 32px 0 0; font-size: 15px"><a href="index.html#research">← All research</a></p>
+<p style="margin: 28px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project, Text Analytics · University of Kelaniya · Jan 2025 – Apr 2025</p>
+<h1 style="margin: 0 0 24px; font-weight: 600; font-size: 38px; line-height: 1.2">Sentiment and Topic Analysis of Smartphone Reviews</h1>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; padding: 20px 22px; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Broader areas</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Natural language processing</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data analytics</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Methods</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Transformers (DistilBERT, DeBERTa-v3)</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Topic modelling (LDA, BERTopic)</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">VADER</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">TF-IDF with logistic regression</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Aspect-based sentiment analysis</span></div>
+</div>
+<h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 600">Overview</h2>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Background</h3>
+<p style="margin: 0 0 14px">Online reviews show what buyers like and dislike about a product. A single star rating hides the detail. A buyer can love the camera of a phone and dislike its battery in the same review.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The gap</h3>
+<p style="margin: 0 0 14px">Reading reviews one by one does not scale. An overall sentiment score for each review also misses which feature the buyer is talking about.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The data</h3>
+<p style="margin: 0 0 14px">I analyzed more than 165,000 smartphone reviews.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">What this project does</h3>
+<p style="margin: 0 0 14px">The project combines two kinds of analysis. Sentiment models score how positive or negative a review is. Topic models find which features a review discusses. Aspect-based sentiment analysis then ties each opinion to the feature it is about.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Outcome</h3>
+<p style="margin: 0 0 14px">The result is a view of sentiment trends for individual features, such as battery life, camera and price.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Terms used in the figures</h3>
+<dl style="margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px"><div><dt style="display: inline; font-weight: 600">Sentiment analysis: </dt><dd style="display: inline; margin: 0">Scoring text by how positive or negative it is.</dd></div><div><dt style="display: inline; font-weight: 600">VADER: </dt><dd style="display: inline; margin: 0">A rule-based sentiment scorer that uses a dictionary of words with known sentiment.</dd></div><div><dt style="display: inline; font-weight: 600">TF-IDF with logistic regression: </dt><dd style="display: inline; margin: 0">A classical approach. TF-IDF turns a text into numbers by weighting its distinctive words. Logistic regression then classifies the text.</dd></div><div><dt style="display: inline; font-weight: 600">DistilBERT and DeBERTa-v3: </dt><dd style="display: inline; margin: 0">Transformer language models, a kind of neural network that reads words in context.</dd></div><div><dt style="display: inline; font-weight: 600">Topic modelling: </dt><dd style="display: inline; margin: 0">Finding the themes that run through a large set of texts without labelling the texts by hand.</dd></div><div><dt style="display: inline; font-weight: 600">BERTopic: </dt><dd style="display: inline; margin: 0">A topic-modelling method that groups texts by the meaning that a language model assigns to them.</dd></div><div><dt style="display: inline; font-weight: 600">Feature-level trends: </dt><dd style="display: inline; margin: 0">How sentiment about one product feature, such as the battery, varies across the reviews.</dd></div></dl>
+<h2 style="margin: 24px 0 16px; font-size: 24px; font-weight: 600">Figure</h2>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Smartphone reviews</b>more than 165,000 reviews</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45; flex: none"><b style="font-weight: 600; display: block">Sentiment</b>VADER, TF-IDF with logistic regression, DistilBERT, DeBERTa-v3</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45; flex: none"><b style="font-weight: 600; display: block">Topics</b>BERTopic</div></div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Feature-level trends</b>battery life, camera, price</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 1.</b> The analysis pipeline.<br><span style="color: #0B4652; font-weight: 500">Takeaway: Joining sentiment with topics shows how buyers feel about each feature.</span></figcaption>
+</figure>
+
+<nav aria-label="More projects" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 24px 0 56px; border-top: 1px solid #E3E7E8; font-size: 15px">
+<a href="hyperspectral.html" style="padding: 10px 0">← Hyperspectral Endmember Extraction</a>
+<a href="pricing-under-drift.html" style="padding: 10px 0">Sequential Pricing Under Drifting Buyer Behavior →</a>
+</nav>
+</main>
+<footer style="border-top: 1px solid #E3E7E8; padding: 20px 24px; text-align: center; font-size: 13px; color: #5B666B">© 2026 Ravindu Rodrigo</footer>
+</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('button[data-menu]');
+  function closeAll(){btns.forEach(function(b){document.getElementById(b.dataset.menu).hidden=true;b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.dataset.menu);var open=m.hidden;closeAll();if(open){m.hidden=false;b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+})();
+</script>
+</body>
+</html>

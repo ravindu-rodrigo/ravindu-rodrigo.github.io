@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequential Pricing Decisions from Small Data | Ravindu Rodrigo</title>
+<meta name="description" content="Ravindu Rodrigo: operations research, stochastic optimization, machine learning, applied probability and game theory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FAFBFB}
+a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
+h1,h2{font-family:'Source Serif 4',Georgia,serif}
+p,li,dl div{text-align:justify;hyphens:auto}
+</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
+<header style="border-bottom: 1px solid #E3E7E8; background: #FFFFFF; position: relative; z-index: 20">
+<nav aria-label="Main" style="max-width: 980px; margin: 0 auto; padding: 8px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px">
+<a href="index.html#top" style="font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 19px; color: #1B1F24; display: flex; align-items: center; gap: 10px"><img src="assets/headshot.jpg" alt="" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: #E6ECED">Ravindu Rodrigo</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 15px; font-weight: 500">
+<div style="position: relative">
+<button type="button" data-menu="research-menu" aria-expanded="false" aria-controls="research-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Research <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<div id="research-menu" hidden style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="pricing-under-drift.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="pricing-from-small-data.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sequential Pricing from Small Data</a>
+<a href="aircraft-maintenance.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Aircraft Maintenance Planning from Supervisor Feedback</a>
+<a href="human-mobility.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Human Mobility Patterns from GPS Traces</a>
+<a href="hyperspectral.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Hyperspectral Endmember Extraction</a>
+<a href="smartphone-reviews.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Sentiment and Topic Analysis of Smartphone Reviews</a>
+<a href="index.html#research" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All research</a>
+</div>
+
+</div>
+<a href="index.html#publications">Publications</a>
+<div style="position: relative">
+<button type="button" data-menu="education-menu" aria-expanded="false" aria-controls="education-menu" style="font: inherit; font-weight: 500; color: #0E5A6B; background: none; border: none; padding: 12px 0; cursor: pointer; display: flex; align-items: center; gap: 6px">Education <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round"><path d="M2.5 4.5 L6 8 L9.5 4.5"></path></svg></button>
+<div id="education-menu" hidden style="position: absolute; top: 100%; left: -12px; width: 320px; max-width: 85vw; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; box-shadow: 0 8px 24px rgba(16,24,40,0.12); padding: 8px; display: flex; flex-direction: column; z-index: 30">
+<a href="purdue-phd.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Ph.D. program, Purdue University</a>
+<a href="kelaniya-masters.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">Master of Data Analytics, University of Kelaniya</a>
+<a href="peradeniya-bsc.html" style="padding: 10px 12px; border-radius: 6px; color: #1B1F24; line-height: 1.4">B.Sc. Engineering, University of Peradeniya</a>
+<a href="index.html#education" style="margin-top: 4px; padding: 10px 12px; border-top: 1px solid #E3E7E8; color: #0E5A6B">All education</a>
+</div>
+
+</div>
+<a href="index.html#teaching">Teaching</a>
+<a href="index.html#awards">Awards</a>
+<a href="beyond-research.html">Beyond research</a>
+<a href="index.html#contact">Contact</a>
+<a href="assets/CV_Ravindu_Rodrigo.pdf" target="_blank" rel="noopener">CV</a>
+</div>
+</nav>
+</header>
+<main style="max-width: 920px; margin: 0 auto; padding: 0 24px">
+<p style="margin: 32px 0 0; font-size: 15px"><a href="index.html#research">← All research</a></p>
+<p style="margin: 28px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Sep 2026 – present</p>
+<h1 style="margin: 0 0 24px; font-weight: 600; font-size: 38px; line-height: 1.2">Sequential Pricing Decisions from Small Data</h1>
+<div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; padding: 20px 22px; background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Broader areas</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Statistical decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data-driven optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Applied probability</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><span style="width: 120px; font-size: 13px; font-weight: 600; color: #3D474C">Methods</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Operational data analytics</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Scale-invariant decision rules</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Likelihood-based inference</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Bayesian averaging over unknown parameters</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #E4EEF0; color: #0B4652; font-size: 13px; font-weight: 500; line-height: 1.5">Competitive-ratio evaluation</span></div>
+</div>
+<h2 style="margin: 0 0 12px; font-size: 24px; font-weight: 600">Overview</h2>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Background</h3>
+<p style="margin: 0 0 14px">A retailer with little demand data still has to decide how much to order. Operational data analytics (ODA) is one way to decide. ODA maps the retailer&#x27;s past demand data directly to an order quantity. A supplier who sells to such a retailer prices against a buyer whose orders change as the buyer&#x27;s data grow.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The setting</h3>
+<p style="margin: 0 0 14px">The supplier posts a wholesale price each period, and the retailer orders by ODA. Demand follows a gamma distribution with an unknown scale and an unknown shape. The retailer knows the shape but not the scale. The supplier sees only its own prices and the retailer&#x27;s orders, not the demand. The retailer starts with only a few demand observations, and the selling horizon is short.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">The gap</h3>
+<p style="margin: 0 0 14px">The companion project judges a pricing policy by its regret over a long horizon. With scarce data and a short horizon, a long-run measure says little. Work on ODA (Liyanage and Shanthikumar, 2005; Feng and Shanthikumar, 2023) takes the view of the decision maker who holds the data. This project takes the view of the supplier, who sees only that decision maker&#x27;s orders.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">What this project shows</h3>
+<p style="margin: 0 0 14px">The answer depends on what the supplier knows. If the supplier knows the shape, the best prices can be fixed in advance and the orders can be ignored. If the supplier does not know the shape, no single pricing policy is best in every case. The supplier can then learn the shape from how the orders grow from one period to the next.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main results so far</h3>
+<p style="margin: 0 0 14px">With a known shape, a fixed price schedule earns the most profit on every demand path. Seeing the retailer&#x27;s demand data would not change any price. With an unknown shape, the growth of the orders identifies the shape, even at a constant price. I derive the likelihood of the shape from the order growth and build several pricing rules on it. Each rule is scored by its competitive ratio over the short horizon. Comparing the rules is still in progress.</p>
+<h3 style="margin: 18px 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Terms used in the figures</h3>
+<dl style="margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px"><div><dt style="display: inline; font-weight: 600">Newsvendor: </dt><dd style="display: inline; margin: 0">A retailer who must order before demand is known. Unsold units are lost, and unmet demand is lost too.</dd></div><div><dt style="display: inline; font-weight: 600">Operational data analytics (ODA): </dt><dd style="display: inline; margin: 0">A method that maps past demand data directly to a decision, here the order quantity. It does not first estimate a demand model and then optimize.</dd></div><div><dt style="display: inline; font-weight: 600">Scale: </dt><dd style="display: inline; margin: 0">The parameter that sets the size of demand. In the model the scale equals the mean of demand.</dd></div><div><dt style="display: inline; font-weight: 600">Shape: </dt><dd style="display: inline; margin: 0">The parameter that sets how variable demand is relative to its mean. A larger shape means steadier demand. The shape does not depend on the scale.</dd></div><div><dt style="display: inline; font-weight: 600">Order growth: </dt><dd style="display: inline; margin: 0">The ratio of one order to the order before it. The scale cancels in this ratio.</dd></div><div><dt style="display: inline; font-weight: 600">Regret: </dt><dd style="display: inline; margin: 0">The profit lost against the best possible policy, usually studied as the horizon grows very long.</dd></div><div><dt style="display: inline; font-weight: 600">Competitive ratio: </dt><dd style="display: inline; margin: 0">The share of the best attainable profit that a pricing policy earns. It lies between 0 and 1.</dd></div><div><dt style="display: inline; font-weight: 600">Horizon: </dt><dd style="display: inline; margin: 0">The number of periods over which the supplier sells to the retailer.</dd></div></dl>
+<h2 style="margin: 24px 0 16px; font-size: 24px; font-weight: 600">Figures</h2>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Retailer</b>holds a few demand observations</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Retailer</b>maps the data directly to an order (ODA)</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>sees the order and the order growth</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>learns the shape and sets the next price</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 1.</b> What each side sees and does in one period.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The order growth carries information about the shape, and the supplier prices with that information.</span></figcaption>
+</figure>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier knows the shape</b>A price schedule fixed in advance is best. The orders can be ignored.</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier does not know the shape</b>No policy is best in every case. The supplier learns the shape from the order growth.</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 2.</b> What the supplier should do at two levels of knowledge.<br><span style="color: #0B4652; font-weight: 500">Takeaway: What the supplier knows decides whether the orders matter for pricing.</span></figcaption>
+</figure>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Long-horizon view</b>Regret: how losses grow as the horizon becomes very long.</div><span style="flex: 0 0 auto; font-weight: 600; color: #4F7480">vs</span><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45; border: 2px solid #0E5A6B"><b style="font-weight: 600; display: block">This project</b>Competitive ratio: the share of the best attainable profit earned over a short, fixed horizon.</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 3.</b> Two ways to judge a pricing policy.<br><span style="color: #0B4652; font-weight: 500">Takeaway: With small data, the supplier faces a short horizon, so the finite-horizon measure is the relevant one.</span></figcaption>
+</figure>
+
+<nav aria-label="More projects" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 24px 0 56px; border-top: 1px solid #E3E7E8; font-size: 15px">
+<a href="pricing-under-drift.html" style="padding: 10px 0">← Sequential Pricing Under Drifting Buyer Behavior</a>
+<a href="aircraft-maintenance.html" style="padding: 10px 0">Aircraft Maintenance Planning from Supervisor Feedback →</a>
+</nav>
+</main>
+<footer style="border-top: 1px solid #E3E7E8; padding: 20px 24px; text-align: center; font-size: 13px; color: #5B666B">© 2026 Ravindu Rodrigo</footer>
+</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('button[data-menu]');
+  function closeAll(){btns.forEach(function(b){document.getElementById(b.dataset.menu).hidden=true;b.setAttribute('aria-expanded','false');});}
+  btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.dataset.menu);var open=m.hidden;closeAll();if(open){m.hidden=false;b.setAttribute('aria-expanded','true');}});});
+  document.addEventListener('click',closeAll);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+})();
+</script>
+</body>
+</html>
