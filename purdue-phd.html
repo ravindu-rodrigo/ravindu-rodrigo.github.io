@@ -12,8 +12,118 @@ body{margin:0;background:#FAFBFB}
 a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
 h1,h2{font-family:'Source Serif 4',Georgia,serif}
 p,li,dl div{text-align:justify;hyphens:auto}
+.sa *{animation-delay:var(--d,0s);animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.sa .fb{transform-box:fill-box;transform-origin:50% 100%}
+.s-tag{animation-name:sTag;animation-duration:20s}
+.s-slip{animation-name:sSlip;animation-duration:20s}
+.s-truck{animation-name:sTruck;animation-duration:20s}
+.s-cust{animation-name:sCust;animation-duration:20s}
+.s-bag{animation-name:sBag;animation-duration:20s}
+.s-hid{animation-name:sHid;animation-duration:20s}
+.s-q{animation-name:sQ;animation-duration:20s}
+.s-glow{animation-name:sGlow;animation-duration:20s}
+.s-bar{animation-name:sBar;animation-duration:40s}
+.s-a{animation-name:sA;animation-duration:40s}
+.s-b{animation-name:sB;animation-duration:40s}
+.s-c1{animation-name:sC1;animation-duration:20s}
+.s-c2a{animation-name:sC2a;animation-duration:40s}
+.s-c2b{animation-name:sC2b;animation-duration:40s}
+.s-c3{animation-name:sC3;animation-duration:20s}
+.s-c4{animation-name:sC4;animation-duration:20s}
+.s-c5{animation-name:sC5;animation-duration:20s}
+.s-c0{animation-name:sHide;animation-duration:20s}
+@keyframes sTag{0%{opacity:0;transform:translateX(0)}3%{opacity:1;transform:translateX(0)}14%{transform:translateX(150px)}18%{opacity:1;transform:translateX(150px)}20%,100%{opacity:0;transform:translateX(150px)}}
+@keyframes sSlip{0%,21%{opacity:0;transform:translateX(0)}24%{opacity:1;transform:translateX(0)}34%{transform:translateX(-150px)}38%{opacity:1;transform:translateX(-150px)}40%,100%{opacity:0;transform:translateX(-150px)}}
+@keyframes sTruck{0%,41%{opacity:0;transform:translateX(0)}44%{opacity:1;transform:translateX(0)}54%{transform:translateX(130px)}58%{opacity:1;transform:translateX(130px)}60%,100%{opacity:0;transform:translateX(130px)}}
+@keyframes sCust{0%,42%{opacity:1;transform:translateX(40px)}54%,92%{opacity:1;transform:translateX(0)}95%{opacity:0;transform:translateX(0)}97%{opacity:0;transform:translateX(40px)}100%{opacity:1;transform:translateX(40px)}}
+@keyframes sBag{0%,54%{opacity:0}58%,92%{opacity:1}95%,100%{opacity:0}}
+@keyframes sHid{0%,40%{opacity:0}44%,95%{opacity:1}100%{opacity:0}}
+@keyframes sQ{0%,81%{opacity:0}85%,96%{opacity:1}100%{opacity:0}}
+@keyframes sGlow{0%,20%{stroke:#4F7480;stroke-width:1.5}24%,36%{stroke:#C7772E;stroke-width:3}40%,60%{stroke:#4F7480;stroke-width:1.5}64%,76%{stroke:#C7772E;stroke-width:3}80%,100%{stroke:#4F7480;stroke-width:1.5}}
+@keyframes sBar{0%,31%{transform:scaleY(1)}37%,81%{transform:scaleY(.55)}87%,100%{transform:scaleY(1)}}
+@keyframes sA{0%,49%{opacity:1}50%,99%{opacity:0}100%{opacity:1}}
+@keyframes sB{0%,49%{opacity:0}50%,99%{opacity:1}100%{opacity:0}}
+@keyframes sC1{0%{opacity:0}2%,18%{opacity:1}20%,100%{opacity:0}}
+@keyframes sC2a{0%,10%{opacity:0}11%,19%{opacity:1}20%,100%{opacity:0}}
+@keyframes sC2b{0%,60%{opacity:0}61%,69%{opacity:1}70%,100%{opacity:0}}
+@keyframes sC3{0%,40%{opacity:0}42%,58%{opacity:1}60%,100%{opacity:0}}
+@keyframes sC4{0%,60%{opacity:0}62%,78%{opacity:1}80%,100%{opacity:0}}
+@keyframes sC5{0%,80%{opacity:0}82%,98%{opacity:1}100%{opacity:0}}
+@keyframes sHide{0%,100%{opacity:0}}
+.b-1{animation-name:bOn1;animation-duration:12s}
+.b-2{animation-name:bOn2;animation-duration:12s}
+.b-3{animation-name:bOn3;animation-duration:12s}
+.b-p1{animation-name:bP1;animation-duration:12s}
+.b-p3{animation-name:bP3;animation-duration:12s}
+@keyframes bOn1{0%,2%{border-color:#CFDADD;box-shadow:none}6%,26%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}32%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes bOn2{0%,38%{border-color:#CFDADD;box-shadow:none}44%,66%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}72%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes bOn3{0%,70%{color:#3D474C}76%,94%{color:#0B4652}100%{color:#3D474C}}
+@keyframes bP1{0%,24%{opacity:0;transform:translateY(-10px)}30%{opacity:1;transform:translateY(-10px)}40%{opacity:1;transform:translateY(10px)}46%,100%{opacity:0;transform:translateY(10px)}}
+@keyframes bP3{0%,68%{opacity:0;transform:translateY(10px)}74%{opacity:1;transform:translateY(10px)}90%{opacity:1;transform:translateY(-10px)}96%,100%{opacity:0;transform:translateY(-10px)}}
+@media (prefers-reduced-motion: reduce){.sa *{animation:none!important}}
+
+.o1{animation-name:o1;animation-duration:16s}.o2{animation-name:o2;animation-duration:16s}.o3{animation-name:o3;animation-duration:16s}.o4{animation-name:o4;animation-duration:16s}
+.f1{animation-name:f1;animation-duration:16s}.f2{animation-name:f2;animation-duration:16s}.f3{animation-name:f3;animation-duration:16s}.f4{animation-name:f4;animation-duration:16s}
+.h0{animation-name:sHide;animation-duration:16s}
+@keyframes o1{0%{opacity:0}2%,23%{opacity:1}25%,100%{opacity:0}}
+@keyframes o2{0%,25%{opacity:0}27%,48%{opacity:1}50%,100%{opacity:0}}
+@keyframes o3{0%,50%{opacity:0}52%,73%{opacity:1}75%,100%{opacity:0}}
+@keyframes o4{0%,75%{opacity:0}77%,97%{opacity:1}100%{opacity:0}}
+@keyframes f1{0%{opacity:0}3%,96%{opacity:1}100%{opacity:0}}
+@keyframes f2{0%,25%{opacity:0}28%,96%{opacity:1}100%{opacity:0}}
+@keyframes f3{0%,50%{opacity:0}53%,96%{opacity:1}100%{opacity:0}}
+@keyframes f4{0%,75%{opacity:0}78%,96%{opacity:1}100%{opacity:0}}
+.a42{animation-name:a42;animation-duration:16s}.a67{animation-name:a67;animation-duration:16s}
+@keyframes a42{0%,41%{opacity:0}44%,96%{opacity:1}100%{opacity:0}}
+@keyframes a67{0%,66%{opacity:0}69%,96%{opacity:1}100%{opacity:0}}
+.sl2{animation-name:sl2;animation-duration:16s}.sl3{animation-name:sl3;animation-duration:16s}
+@keyframes sl2{0%,26%{opacity:0;transform:translateX(0)}29%{opacity:1;transform:translateX(0)}40%{opacity:1;transform:translateX(-150px)}43%,100%{opacity:0;transform:translateX(-150px)}}
+@keyframes sl3{0%,51%{opacity:0;transform:translateX(0)}54%{opacity:1;transform:translateX(0)}65%{opacity:1;transform:translateX(-150px)}68%,100%{opacity:0;transform:translateX(-150px)}}
+.gl4{animation-name:gl4;animation-duration:16s}
+@keyframes gl4{0%,75%{stroke:#4F7480;stroke-width:1.5}79%,95%{stroke:#C7772E;stroke-width:3}100%{stroke:#4F7480;stroke-width:1.5}}
+.mv1{animation-name:mv1;animation-duration:16s}
+@keyframes mv1{0%{opacity:0;transform:translateX(0)}3%{opacity:1;transform:translateX(0)}18%,96%{opacity:1;transform:translateX(250px)}100%{opacity:0;transform:translateX(250px)}}
+.dk{animation-name:dk;animation-duration:16s;animation-timing-function:linear!important;transform-box:fill-box;transform-origin:0 50%}
+@keyframes dk{0%{transform:scaleX(1)}96%{transform:scaleX(.4)}100%{transform:scaleX(1)}}
+.pm{animation-name:pm;animation-duration:16s}
+@keyframes pm{0%,3%{transform:translate(0,0)}9%,10%{transform:translate(160px,-120px)}16%,17%{transform:translate(330px,-10px)}23%,100%{transform:translate(0,0)}}
+.a9{animation-name:a9;animation-duration:16s}.a16{animation-name:a16;animation-duration:16s}.a23{animation-name:a23;animation-duration:16s}
+@keyframes a9{0%,6%{opacity:0}9%,96%{opacity:1}100%{opacity:0}}
+@keyframes a16{0%,13%{opacity:0}16%,96%{opacity:1}100%{opacity:0}}
+@keyframes a23{0%,20%{opacity:0}23%,96%{opacity:1}100%{opacity:0}}
+.sat{animation-name:sat;animation-duration:16s}
+@keyframes sat{0%,2%{transform:translateX(0)}22%,96%{transform:translateX(330px)}100%{transform:translateX(0)}}
+.r4-1{animation-name:r41;animation-duration:12s}.r4-2{animation-name:r42;animation-duration:12s}.r4-3{animation-name:r43;animation-duration:12s}.r4-4{animation-name:r44;animation-duration:12s}
+@keyframes r41{0%{border-color:#CFDADD;box-shadow:none}4%,21%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}25%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes r42{0%,25%{border-color:#CFDADD;box-shadow:none}29%,46%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}50%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes r43{0%,50%{border-color:#CFDADD;box-shadow:none}54%,71%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}75%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes r44{0%,75%{border-color:#CFDADD;box-shadow:none}79%,96%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}100%{border-color:#CFDADD;box-shadow:none}}
+.pc{transition:transform .2s ease,box-shadow .2s ease}.pc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(16,24,40,.08)}
+.ar{display:inline-block;transition:transform .2s ease}.pc:hover .ar{transform:translateX(5px)}
+.bt{transition:transform .15s ease,box-shadow .15s ease}.bt:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(16,24,40,.12);text-decoration:none}
+.mini *{animation-duration:6s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-delay:-5.4s;animation-play-state:paused}
+.pc:hover .mini *{animation-play-state:running}
+.mA{animation-name:mA}.mB{animation-name:mB}.mC{animation-name:mC}.mR{animation-name:mR}.mL{animation-name:mL}.mT{animation-name:mT}
+@keyframes mA{0%{opacity:0}8%,92%{opacity:1}100%{opacity:0}}
+@keyframes mB{0%,33%{opacity:0}41%,92%{opacity:1}100%{opacity:0}}
+@keyframes mC{0%,66%{opacity:0}74%,92%{opacity:1}100%{opacity:0}}
+@keyframes mR{0%{opacity:0;transform:translateX(0)}6%{opacity:1;transform:translateX(0)}38%,92%{opacity:1;transform:translateX(34px)}100%{opacity:0;transform:translateX(34px)}}
+@keyframes mL{0%,44%{opacity:0;transform:translateX(0)}50%{opacity:1;transform:translateX(0)}82%,92%{opacity:1;transform:translateX(-34px)}100%{opacity:0;transform:translateX(-34px)}}
+@keyframes mT{0%,4%{transform:translate(0,0)}30%,34%{transform:translate(45px,-34px)}60%,64%{transform:translate(92px,2px)}92%,100%{transform:translate(0,0)}}
+.fc{animation-duration:12.5s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.fc1{animation-name:fc1}.fc2{animation-name:fc2}.fc3{animation-name:fc3}.fc4{animation-name:fc4}.fc5{animation-name:fc5}
+@keyframes fc1{0%,17%{color:#1B1F24}20%,97%{color:#808D92}100%{color:#1B1F24}}
+@keyframes fc2{0%,17%{color:#808D92}20%,37%{color:#1B1F24}40%,100%{color:#808D92}}
+@keyframes fc3{0%,37%{color:#808D92}40%,57%{color:#1B1F24}60%,100%{color:#808D92}}
+@keyframes fc4{0%,57%{color:#808D92}60%,77%{color:#1B1F24}80%,100%{color:#808D92}}
+@keyframes fc5{0%,77%{color:#808D92}80%,97%{color:#1B1F24}100%{color:#808D92}}
+.hbA{animation:hbA 19s ease-in-out infinite alternate}.hbB{animation:hbB 26s ease-in-out infinite alternate}
+@keyframes hbA{from{transform:translate(0,0)}to{transform:translate(18px,-12px)}}
+@keyframes hbB{from{transform:translate(0,0)}to{transform:translate(-16px,14px)}}
+@media (max-width:700px){.hbA,.hbB{display:none}}
+@media (prefers-reduced-motion: reduce){.pc,.ar,.bt{transition:none}.pc:hover,.bt:hover,.pc:hover .ar{transform:none}.mini *,.fc,.hbA,.hbB{animation:none!important}}
 </style>
-<style>[hidden]{display:none!important}html{scroll-behavior:smooth}</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}</style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
@@ -99,26 +209,35 @@ p,li,dl div{text-align:justify;hyphens:auto}
 </div>
 <h2 style="margin: 40px 0 16px; font-size: 24px; font-weight: 600">Projects</h2>
 <div style="display: flex; flex-direction: column; gap: 20px">
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main research · with Prof. William Haskell · Purdue University · May 2026 – present</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="pricing-under-drift.html" style="color: #1B1F24">Sequential Pricing Decisions Under Drifting Buyer Behavior</a></h3>
 <p style="margin: 0 0 14px">A supplier has to keep pricing for a retailer whose behavior drifts over time. This project wraps an existing pricing policy in a self-tuning layer, so the supplier no longer needs to know how much the retailer drifts.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Online learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Stochastic optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
-<a href="pricing-under-drift.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="pricing-under-drift.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><path d="M8 70 V44 L26 32 L44 44 V70 Z" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></path><rect x="106" y="42" width="36" height="28" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><path d="M102 42 H146 L142 32 H106 Z" fill="#0E5A6B"></path><rect class="mR" x="48" y="38" width="22" height="13" rx="3" fill="#C7772E"></rect><rect class="mL" x="80" y="56" width="22" height="13" rx="2" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect></svg></div>
 </article>
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Sep 2026 – present</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="pricing-from-small-data.html" style="color: #1B1F24">Sequential Pricing Decisions from Small Data</a></h3>
 <p style="margin: 0 0 14px">The same pricing problem, now with a retailer who orders from only a few demand observations. This project studies what the supplier can learn from the growth of the orders, and judges pricing policies over a short horizon.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Statistical decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data-driven optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Applied probability</span></div>
-<a href="pricing-from-small-data.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="pricing-from-small-data.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><rect x="8" y="14" width="56" height="56" rx="6" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><circle cx="24" cy="46" r="4" fill="#C7772E"></circle><circle cx="36" cy="34" r="4" fill="#C7772E"></circle><circle cx="46" cy="50" r="4" fill="#C7772E"></circle><circle class="mB" cx="54" cy="30" r="4" fill="#9A5A22"></circle><line x1="84" y1="70" x2="142" y2="70" stroke="#4F7480" stroke-width="1.5"></line><rect class="mA" x="92" y="48" width="16" height="22" fill="#0E5A6B"></rect><rect class="mC" x="118" y="30" width="16" height="40" fill="#0E5A6B"></rect></svg></div>
 </article>
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Oct 2026 – present</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="aircraft-maintenance.html" style="color: #1B1F24">Aircraft Maintenance Planning from Supervisor Feedback</a></h3>
 <p style="margin: 0 0 14px">On a carrier deck, a supervisor knows which maintenance plans work but cannot write that knowledge down. This project designs a planner that learns it from the plans the supervisor rejects and ranks, and that knows when to stop asking.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
-<a href="aircraft-maintenance.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="aircraft-maintenance.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><rect x="26" y="26" width="26" height="36" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><path d="M32 40 h14 M32 48 h14" stroke="#CFDADD" stroke-width="2"></path><rect x="62" y="26" width="26" height="36" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><path d="M68 40 h14 M68 48 h14" stroke="#CFDADD" stroke-width="2"></path><rect x="98" y="26" width="26" height="36" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><path d="M104 40 h14 M104 48 h14" stroke="#CFDADD" stroke-width="2"></path><path class="mB" d="M66 30 L84 58 M84 30 L66 58" stroke="#B4442F" stroke-width="3.5" stroke-linecap="round"></path><g class="mC"><circle cx="111" cy="22" r="8" fill="#0E5A6B"></circle><circle cx="39" cy="22" r="8" fill="#0E5A6B"></circle><text x="111" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">1</text><text x="39" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">2</text></g></svg></div>
 </article>
 </div>
 </main>
@@ -131,6 +250,14 @@ p,li,dl div{text-align:justify;hyphens:auto}
   btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.dataset.menu);var open=m.hidden;closeAll();if(open){m.hidden=false;b.setAttribute('aria-expanded','true');}});});
   document.addEventListener('click',closeAll);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm){
+    document.documentElement.classList.add('js');
+    var rv=[];
+    document.querySelectorAll('main > section, main figure').forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight)return;el.classList.add('rv');rv.push(el);});
+    var show=function(){rv=rv.filter(function(el){if(el.getBoundingClientRect().top<window.innerHeight*0.94){el.classList.add('in');return false;}return true;});};
+    window.addEventListener('scroll',show,{passive:true});window.addEventListener('resize',show);
+  }
 })();
 </script>
 </body>

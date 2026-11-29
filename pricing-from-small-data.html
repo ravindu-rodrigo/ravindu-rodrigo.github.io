@@ -12,8 +12,118 @@ body{margin:0;background:#FAFBFB}
 a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
 h1,h2{font-family:'Source Serif 4',Georgia,serif}
 p,li,dl div{text-align:justify;hyphens:auto}
+.sa *{animation-delay:var(--d,0s);animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.sa .fb{transform-box:fill-box;transform-origin:50% 100%}
+.s-tag{animation-name:sTag;animation-duration:20s}
+.s-slip{animation-name:sSlip;animation-duration:20s}
+.s-truck{animation-name:sTruck;animation-duration:20s}
+.s-cust{animation-name:sCust;animation-duration:20s}
+.s-bag{animation-name:sBag;animation-duration:20s}
+.s-hid{animation-name:sHid;animation-duration:20s}
+.s-q{animation-name:sQ;animation-duration:20s}
+.s-glow{animation-name:sGlow;animation-duration:20s}
+.s-bar{animation-name:sBar;animation-duration:40s}
+.s-a{animation-name:sA;animation-duration:40s}
+.s-b{animation-name:sB;animation-duration:40s}
+.s-c1{animation-name:sC1;animation-duration:20s}
+.s-c2a{animation-name:sC2a;animation-duration:40s}
+.s-c2b{animation-name:sC2b;animation-duration:40s}
+.s-c3{animation-name:sC3;animation-duration:20s}
+.s-c4{animation-name:sC4;animation-duration:20s}
+.s-c5{animation-name:sC5;animation-duration:20s}
+.s-c0{animation-name:sHide;animation-duration:20s}
+@keyframes sTag{0%{opacity:0;transform:translateX(0)}3%{opacity:1;transform:translateX(0)}14%{transform:translateX(150px)}18%{opacity:1;transform:translateX(150px)}20%,100%{opacity:0;transform:translateX(150px)}}
+@keyframes sSlip{0%,21%{opacity:0;transform:translateX(0)}24%{opacity:1;transform:translateX(0)}34%{transform:translateX(-150px)}38%{opacity:1;transform:translateX(-150px)}40%,100%{opacity:0;transform:translateX(-150px)}}
+@keyframes sTruck{0%,41%{opacity:0;transform:translateX(0)}44%{opacity:1;transform:translateX(0)}54%{transform:translateX(130px)}58%{opacity:1;transform:translateX(130px)}60%,100%{opacity:0;transform:translateX(130px)}}
+@keyframes sCust{0%,42%{opacity:1;transform:translateX(40px)}54%,92%{opacity:1;transform:translateX(0)}95%{opacity:0;transform:translateX(0)}97%{opacity:0;transform:translateX(40px)}100%{opacity:1;transform:translateX(40px)}}
+@keyframes sBag{0%,54%{opacity:0}58%,92%{opacity:1}95%,100%{opacity:0}}
+@keyframes sHid{0%,40%{opacity:0}44%,95%{opacity:1}100%{opacity:0}}
+@keyframes sQ{0%,81%{opacity:0}85%,96%{opacity:1}100%{opacity:0}}
+@keyframes sGlow{0%,20%{stroke:#4F7480;stroke-width:1.5}24%,36%{stroke:#C7772E;stroke-width:3}40%,60%{stroke:#4F7480;stroke-width:1.5}64%,76%{stroke:#C7772E;stroke-width:3}80%,100%{stroke:#4F7480;stroke-width:1.5}}
+@keyframes sBar{0%,31%{transform:scaleY(1)}37%,81%{transform:scaleY(.55)}87%,100%{transform:scaleY(1)}}
+@keyframes sA{0%,49%{opacity:1}50%,99%{opacity:0}100%{opacity:1}}
+@keyframes sB{0%,49%{opacity:0}50%,99%{opacity:1}100%{opacity:0}}
+@keyframes sC1{0%{opacity:0}2%,18%{opacity:1}20%,100%{opacity:0}}
+@keyframes sC2a{0%,10%{opacity:0}11%,19%{opacity:1}20%,100%{opacity:0}}
+@keyframes sC2b{0%,60%{opacity:0}61%,69%{opacity:1}70%,100%{opacity:0}}
+@keyframes sC3{0%,40%{opacity:0}42%,58%{opacity:1}60%,100%{opacity:0}}
+@keyframes sC4{0%,60%{opacity:0}62%,78%{opacity:1}80%,100%{opacity:0}}
+@keyframes sC5{0%,80%{opacity:0}82%,98%{opacity:1}100%{opacity:0}}
+@keyframes sHide{0%,100%{opacity:0}}
+.b-1{animation-name:bOn1;animation-duration:12s}
+.b-2{animation-name:bOn2;animation-duration:12s}
+.b-3{animation-name:bOn3;animation-duration:12s}
+.b-p1{animation-name:bP1;animation-duration:12s}
+.b-p3{animation-name:bP3;animation-duration:12s}
+@keyframes bOn1{0%,2%{border-color:#CFDADD;box-shadow:none}6%,26%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}32%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes bOn2{0%,38%{border-color:#CFDADD;box-shadow:none}44%,66%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}72%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes bOn3{0%,70%{color:#3D474C}76%,94%{color:#0B4652}100%{color:#3D474C}}
+@keyframes bP1{0%,24%{opacity:0;transform:translateY(-10px)}30%{opacity:1;transform:translateY(-10px)}40%{opacity:1;transform:translateY(10px)}46%,100%{opacity:0;transform:translateY(10px)}}
+@keyframes bP3{0%,68%{opacity:0;transform:translateY(10px)}74%{opacity:1;transform:translateY(10px)}90%{opacity:1;transform:translateY(-10px)}96%,100%{opacity:0;transform:translateY(-10px)}}
+@media (prefers-reduced-motion: reduce){.sa *{animation:none!important}}
+
+.o1{animation-name:o1;animation-duration:16s}.o2{animation-name:o2;animation-duration:16s}.o3{animation-name:o3;animation-duration:16s}.o4{animation-name:o4;animation-duration:16s}
+.f1{animation-name:f1;animation-duration:16s}.f2{animation-name:f2;animation-duration:16s}.f3{animation-name:f3;animation-duration:16s}.f4{animation-name:f4;animation-duration:16s}
+.h0{animation-name:sHide;animation-duration:16s}
+@keyframes o1{0%{opacity:0}2%,23%{opacity:1}25%,100%{opacity:0}}
+@keyframes o2{0%,25%{opacity:0}27%,48%{opacity:1}50%,100%{opacity:0}}
+@keyframes o3{0%,50%{opacity:0}52%,73%{opacity:1}75%,100%{opacity:0}}
+@keyframes o4{0%,75%{opacity:0}77%,97%{opacity:1}100%{opacity:0}}
+@keyframes f1{0%{opacity:0}3%,96%{opacity:1}100%{opacity:0}}
+@keyframes f2{0%,25%{opacity:0}28%,96%{opacity:1}100%{opacity:0}}
+@keyframes f3{0%,50%{opacity:0}53%,96%{opacity:1}100%{opacity:0}}
+@keyframes f4{0%,75%{opacity:0}78%,96%{opacity:1}100%{opacity:0}}
+.a42{animation-name:a42;animation-duration:16s}.a67{animation-name:a67;animation-duration:16s}
+@keyframes a42{0%,41%{opacity:0}44%,96%{opacity:1}100%{opacity:0}}
+@keyframes a67{0%,66%{opacity:0}69%,96%{opacity:1}100%{opacity:0}}
+.sl2{animation-name:sl2;animation-duration:16s}.sl3{animation-name:sl3;animation-duration:16s}
+@keyframes sl2{0%,26%{opacity:0;transform:translateX(0)}29%{opacity:1;transform:translateX(0)}40%{opacity:1;transform:translateX(-150px)}43%,100%{opacity:0;transform:translateX(-150px)}}
+@keyframes sl3{0%,51%{opacity:0;transform:translateX(0)}54%{opacity:1;transform:translateX(0)}65%{opacity:1;transform:translateX(-150px)}68%,100%{opacity:0;transform:translateX(-150px)}}
+.gl4{animation-name:gl4;animation-duration:16s}
+@keyframes gl4{0%,75%{stroke:#4F7480;stroke-width:1.5}79%,95%{stroke:#C7772E;stroke-width:3}100%{stroke:#4F7480;stroke-width:1.5}}
+.mv1{animation-name:mv1;animation-duration:16s}
+@keyframes mv1{0%{opacity:0;transform:translateX(0)}3%{opacity:1;transform:translateX(0)}18%,96%{opacity:1;transform:translateX(250px)}100%{opacity:0;transform:translateX(250px)}}
+.dk{animation-name:dk;animation-duration:16s;animation-timing-function:linear!important;transform-box:fill-box;transform-origin:0 50%}
+@keyframes dk{0%{transform:scaleX(1)}96%{transform:scaleX(.4)}100%{transform:scaleX(1)}}
+.pm{animation-name:pm;animation-duration:16s}
+@keyframes pm{0%,3%{transform:translate(0,0)}9%,10%{transform:translate(160px,-120px)}16%,17%{transform:translate(330px,-10px)}23%,100%{transform:translate(0,0)}}
+.a9{animation-name:a9;animation-duration:16s}.a16{animation-name:a16;animation-duration:16s}.a23{animation-name:a23;animation-duration:16s}
+@keyframes a9{0%,6%{opacity:0}9%,96%{opacity:1}100%{opacity:0}}
+@keyframes a16{0%,13%{opacity:0}16%,96%{opacity:1}100%{opacity:0}}
+@keyframes a23{0%,20%{opacity:0}23%,96%{opacity:1}100%{opacity:0}}
+.sat{animation-name:sat;animation-duration:16s}
+@keyframes sat{0%,2%{transform:translateX(0)}22%,96%{transform:translateX(330px)}100%{transform:translateX(0)}}
+.r4-1{animation-name:r41;animation-duration:12s}.r4-2{animation-name:r42;animation-duration:12s}.r4-3{animation-name:r43;animation-duration:12s}.r4-4{animation-name:r44;animation-duration:12s}
+@keyframes r41{0%{border-color:#CFDADD;box-shadow:none}4%,21%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}25%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes r42{0%,25%{border-color:#CFDADD;box-shadow:none}29%,46%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}50%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes r43{0%,50%{border-color:#CFDADD;box-shadow:none}54%,71%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}75%,100%{border-color:#CFDADD;box-shadow:none}}
+@keyframes r44{0%,75%{border-color:#CFDADD;box-shadow:none}79%,96%{border-color:#0E5A6B;box-shadow:0 0 0 3px #B9D5DB}100%{border-color:#CFDADD;box-shadow:none}}
+.pc{transition:transform .2s ease,box-shadow .2s ease}.pc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(16,24,40,.08)}
+.ar{display:inline-block;transition:transform .2s ease}.pc:hover .ar{transform:translateX(5px)}
+.bt{transition:transform .15s ease,box-shadow .15s ease}.bt:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(16,24,40,.12);text-decoration:none}
+.mini *{animation-duration:6s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-delay:-5.4s;animation-play-state:paused}
+.pc:hover .mini *{animation-play-state:running}
+.mA{animation-name:mA}.mB{animation-name:mB}.mC{animation-name:mC}.mR{animation-name:mR}.mL{animation-name:mL}.mT{animation-name:mT}
+@keyframes mA{0%{opacity:0}8%,92%{opacity:1}100%{opacity:0}}
+@keyframes mB{0%,33%{opacity:0}41%,92%{opacity:1}100%{opacity:0}}
+@keyframes mC{0%,66%{opacity:0}74%,92%{opacity:1}100%{opacity:0}}
+@keyframes mR{0%{opacity:0;transform:translateX(0)}6%{opacity:1;transform:translateX(0)}38%,92%{opacity:1;transform:translateX(34px)}100%{opacity:0;transform:translateX(34px)}}
+@keyframes mL{0%,44%{opacity:0;transform:translateX(0)}50%{opacity:1;transform:translateX(0)}82%,92%{opacity:1;transform:translateX(-34px)}100%{opacity:0;transform:translateX(-34px)}}
+@keyframes mT{0%,4%{transform:translate(0,0)}30%,34%{transform:translate(45px,-34px)}60%,64%{transform:translate(92px,2px)}92%,100%{transform:translate(0,0)}}
+.fc{animation-duration:12.5s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.fc1{animation-name:fc1}.fc2{animation-name:fc2}.fc3{animation-name:fc3}.fc4{animation-name:fc4}.fc5{animation-name:fc5}
+@keyframes fc1{0%,17%{color:#1B1F24}20%,97%{color:#808D92}100%{color:#1B1F24}}
+@keyframes fc2{0%,17%{color:#808D92}20%,37%{color:#1B1F24}40%,100%{color:#808D92}}
+@keyframes fc3{0%,37%{color:#808D92}40%,57%{color:#1B1F24}60%,100%{color:#808D92}}
+@keyframes fc4{0%,57%{color:#808D92}60%,77%{color:#1B1F24}80%,100%{color:#808D92}}
+@keyframes fc5{0%,77%{color:#808D92}80%,97%{color:#1B1F24}100%{color:#808D92}}
+.hbA{animation:hbA 19s ease-in-out infinite alternate}.hbB{animation:hbB 26s ease-in-out infinite alternate}
+@keyframes hbA{from{transform:translate(0,0)}to{transform:translate(18px,-12px)}}
+@keyframes hbB{from{transform:translate(0,0)}to{transform:translate(-16px,14px)}}
+@media (max-width:700px){.hbA,.hbB{display:none}}
+@media (prefers-reduced-motion: reduce){.pc,.ar,.bt{transition:none}.pc:hover,.bt:hover,.pc:hover .ar{transform:none}.mini *,.fc,.hbA,.hbB{animation:none!important}}
 </style>
-<style>[hidden]{display:none!important}html{scroll-behavior:smooth}</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}</style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
@@ -76,19 +186,24 @@ p,li,dl div{text-align:justify;hyphens:auto}
 <dl style="margin: 0 0 14px; display: flex; flex-direction: column; gap: 8px"><div><dt style="display: inline; font-weight: 600">Newsvendor: </dt><dd style="display: inline; margin: 0">A retailer who must order before demand is known. Unsold units are lost, and unmet demand is lost too.</dd></div><div><dt style="display: inline; font-weight: 600">Operational data analytics (ODA): </dt><dd style="display: inline; margin: 0">A method that maps past demand data directly to a decision, here the order quantity. It does not first estimate a demand model and then optimize.</dd></div><div><dt style="display: inline; font-weight: 600">Scale: </dt><dd style="display: inline; margin: 0">The parameter that sets the size of demand. In the model the scale equals the mean of demand.</dd></div><div><dt style="display: inline; font-weight: 600">Shape: </dt><dd style="display: inline; margin: 0">The parameter that sets how variable demand is relative to its mean. A larger shape means steadier demand. The shape does not depend on the scale.</dd></div><div><dt style="display: inline; font-weight: 600">Order growth: </dt><dd style="display: inline; margin: 0">The ratio of one order to the order before it. The scale cancels in this ratio.</dd></div><div><dt style="display: inline; font-weight: 600">Regret: </dt><dd style="display: inline; margin: 0">The profit lost against the best possible policy, usually studied as the horizon grows very long.</dd></div><div><dt style="display: inline; font-weight: 600">Competitive ratio: </dt><dd style="display: inline; margin: 0">The share of the best attainable profit that a pricing policy earns. It lies between 0 and 1.</dd></div><div><dt style="display: inline; font-weight: 600">Horizon: </dt><dd style="display: inline; margin: 0">The number of periods over which the supplier sells to the retailer.</dd></div></dl>
 <h2 style="margin: 24px 0 16px; font-size: 24px; font-weight: 600">Figures</h2>
 <figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Retailer</b>holds a few demand observations</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Retailer</b>maps the data directly to an order (ODA)</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>sees the order and the order growth</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>learns the shape and sets the next price</div></div>
+<div class="sa"><svg viewBox="0 0 760 300" role="img" aria-label="Animated story. A retailer holds only a few demand observations and turns them directly into an order. Each period adds one observation and the order changes. The supplier sees only the orders, and the growth of the orders reveals the shape of demand." style="display: block; width: 100%; height: auto; font-family: Inter, system-ui, sans-serif"><line x1="16" y1="250" x2="744" y2="250" stroke="#CFDADD" stroke-width="2"></line><path d="M30 250 V150 L100 112 L170 150 V250 Z" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></path><rect x="76" y="188" width="48" height="62" fill="#E4EEF0" stroke="#4F7480" stroke-width="1.5"></rect><path d="M76 204 H124 M76 220 H124 M76 236 H124" stroke="#4F7480" stroke-width="1"></path><circle cx="194" cy="206" r="8" fill="#0E5A6B"></circle><path d="M184 250 V228 a10 10 0 0 1 20 0 V250 Z" fill="#0E5A6B"></path><text x="100" y="276" text-anchor="middle" font-size="15" font-weight="600" fill="#1B1F24">Supplier</text><rect x="360" y="160" width="140" height="90" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><path d="M352 160 H508 L498 138 H362 Z" fill="#0E5A6B"></path><rect x="374" y="182" width="52" height="40" fill="#E4EEF0" stroke="#4F7480" stroke-width="1.5"></rect><rect x="446" y="182" width="38" height="68" fill="#E4EEF0" stroke="#4F7480" stroke-width="1.5"></rect><circle cx="400" cy="178" r="8" fill="#4F7480"></circle><path d="M390 222 V200 a10 10 0 0 1 20 0 V222 Z" fill="#4F7480"></path><rect x="374" y="222" width="52" height="28" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><text x="430" y="276" text-anchor="middle" font-size="15" font-weight="600" fill="#1B1F24">Retailer</text><rect x="372" y="30" width="116" height="92" rx="8" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><text x="430" y="48" text-anchor="middle" font-size="12" font-weight="600" fill="#1B1F24">Demand data</text><circle cx="404" cy="84" r="5" fill="#C7772E"></circle><circle cx="424" cy="72" r="5" fill="#C7772E"></circle><circle cx="444" cy="88" r="5" fill="#C7772E"></circle><circle class="f3" cx="462" cy="76" r="5" fill="#9A5A22"></circle><text x="430" y="112" text-anchor="middle" font-size="11" font-weight="500" fill="#3D474C">only a few points</text><path d="M430 122 V138" stroke="#4F7480" stroke-width="1.5" stroke-dasharray="3 3"></path><rect class="gl4" x="36" y="14" width="150" height="88" rx="8" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><text x="111" y="32" text-anchor="middle" font-size="12" font-weight="600" fill="#1B1F24">Orders seen</text><line x1="56" y1="92" x2="166" y2="92" stroke="#4F7480" stroke-width="1.5"></line><rect class="a42" x="76" y="66" width="26" height="26" fill="#0E5A6B"></rect><rect class="a67" x="116" y="50" width="26" height="42" fill="#0E5A6B"></rect><g class="f4"><path d="M89 60 L124 44" stroke="#C7772E" stroke-width="2" fill="none"></path><path d="M124 44 l-9 0 M124 44 l-4 8" stroke="#C7772E" stroke-width="2" fill="none"></path></g><g class="f4"><rect x="196" y="40" width="132" height="42" rx="10" fill="#FFFFFF" stroke="#C7772E" stroke-width="1.5"></rect><text x="262" y="58" text-anchor="middle" font-size="12" font-weight="600" fill="#9A5A22">Order growth</text><text x="262" y="74" text-anchor="middle" font-size="12" font-weight="500" fill="#9A5A22">reveals the shape</text></g><g class="sl2" style="opacity: 0"><rect x="268" y="150" width="80" height="26" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><text x="308" y="168" text-anchor="middle" font-size="13" font-weight="600" fill="#0E5A6B">Order 1</text></g><g class="sl3" style="opacity: 0"><rect x="268" y="150" width="80" height="26" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><text x="308" y="168" text-anchor="middle" font-size="13" font-weight="600" fill="#0E5A6B">Order 2</text></g><circle cx="628" cy="206" r="8" fill="#C7772E"></circle><path d="M618 250 V228 a10 10 0 0 1 20 0 V250 Z" fill="#C7772E"></path><circle cx="664" cy="206" r="8" fill="#9A5A22"></circle><path d="M654 250 V228 a10 10 0 0 1 20 0 V250 Z" fill="#9A5A22"></path><circle cx="700" cy="206" r="8" fill="#C7772E"></circle><path d="M690 250 V228 a10 10 0 0 1 20 0 V250 Z" fill="#C7772E"></path><text x="664" y="276" text-anchor="middle" font-size="15" font-weight="600" fill="#1B1F24">Customers</text><path d="M540 60 V244" stroke="#C7772E" stroke-width="1.5" stroke-dasharray="5 5"></path><text x="650" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#9A5A22">Demand</text><text x="650" y="166" text-anchor="middle" font-size="12" font-weight="400" fill="#9A5A22">hidden from the supplier</text></svg><div aria-hidden="true" style="display: grid; min-height: 52px; align-items: center; margin-top: 8px; font-size: 15px; font-weight: 500; color: #1B1F24"><p class="o1" style="margin: 0; grid-area: 1 / 1; text-align: center; hyphens: none; opacity: 0">1. The retailer has only a few demand observations.</p><p class="o2" style="margin: 0; grid-area: 1 / 1; text-align: center; hyphens: none; opacity: 0">2. The retailer maps the data directly to an order. This is operational data analytics.</p><p class="o3" style="margin: 0; grid-area: 1 / 1; text-align: center; hyphens: none; opacity: 0">3. Each period adds one observation, so the next order is different.</p><p class="o4" style="margin: 0; grid-area: 1 / 1; text-align: center; hyphens: none; opacity: 0">4. The supplier sees only the orders. Their growth reveals the shape of demand.</p><p class="h0" style="margin: 0; grid-area: 1 / 1; text-align: center; hyphens: none; opacity: 1">A retailer orders from only a few demand observations. The supplier sees only the orders, and the growth of the orders reveals the shape of demand.</p></div></div>
 
-<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 1.</b> What each side sees and does in one period.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The order growth carries information about the shape, and the supplier prices with that information.</span></figcaption>
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 1.</b> The small-data pricing problem, shown as a story. The order sizes are illustrative.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The supplier never sees the demand, but the orders still carry information about it.</span></figcaption>
+</figure>
+<figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
+<div class="sa" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><div class="r4-1" style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Retailer</b>holds a few demand observations</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div class="r4-2" style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Retailer</b>maps the data directly to an order (ODA)</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div class="r4-3" style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>sees the order and the order growth</div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="flex: 0 0 auto; fill: none; stroke: #4F7480; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M4 12 H19 M14 7 L19 12 L14 17"></path></svg><div class="r4-4" style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier</b>learns the shape and sets the next price</div></div>
+
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 2.</b> What each side sees and does in one period.<br><span style="color: #0B4652; font-weight: 500">Takeaway: The order growth carries information about the shape, and the supplier prices with that information.</span></figcaption>
 </figure>
 <figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
 <div style="display: flex; flex-wrap: wrap; gap: 10px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier knows the shape</b>A price schedule fixed in advance is best. The orders can be ignored.</div><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Supplier does not know the shape</b>No policy is best in every case. The supplier learns the shape from the order growth.</div></div>
 
-<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 2.</b> What the supplier should do at two levels of knowledge.<br><span style="color: #0B4652; font-weight: 500">Takeaway: What the supplier knows decides whether the orders matter for pricing.</span></figcaption>
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 3.</b> What the supplier should do at two levels of knowledge.<br><span style="color: #0B4652; font-weight: 500">Takeaway: What the supplier knows decides whether the orders matter for pricing.</span></figcaption>
 </figure>
 <figure style="margin: 0 0 28px; background: #F1F5F6; border-radius: 12px; padding: 24px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px"><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45"><b style="font-weight: 600; display: block">Long-horizon view</b>Regret: how losses grow as the horizon becomes very long.</div><span style="flex: 0 0 auto; font-weight: 600; color: #4F7480">vs</span><div style="flex: 1 1 150px; min-width: 0; box-sizing: border-box; background: #FFFFFF; border: 1px solid #CFDADD; border-radius: 10px; padding: 14px 16px; text-align: center; font-size: 15px; line-height: 1.45; border: 2px solid #0E5A6B"><b style="font-weight: 600; display: block">This project</b>Competitive ratio: the share of the best attainable profit earned over a short, fixed horizon.</div></div>
 
-<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 3.</b> Two ways to judge a pricing policy.<br><span style="color: #0B4652; font-weight: 500">Takeaway: With small data, the supplier faces a short horizon, so the finite-horizon measure is the relevant one.</span></figcaption>
+<figcaption style="margin-top: 16px; font-size: 14px; color: #3D474C"><b style="font-weight: 600; color: #1B1F24">Figure 4.</b> Two ways to judge a pricing policy.<br><span style="color: #0B4652; font-weight: 500">Takeaway: With small data, the supplier faces a short horizon, so the finite-horizon measure is the relevant one.</span></figcaption>
 </figure>
 
 <nav aria-label="More projects" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 24px 0 56px; border-top: 1px solid #E3E7E8; font-size: 15px">
@@ -105,6 +220,14 @@ p,li,dl div{text-align:justify;hyphens:auto}
   btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.dataset.menu);var open=m.hidden;closeAll();if(open){m.hidden=false;b.setAttribute('aria-expanded','true');}});});
   document.addEventListener('click',closeAll);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm){
+    document.documentElement.classList.add('js');
+    var rv=[];
+    document.querySelectorAll('main > section, main figure').forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight)return;el.classList.add('rv');rv.push(el);});
+    var show=function(){rv=rv.filter(function(el){if(el.getBoundingClientRect().top<window.innerHeight*0.94){el.classList.add('in');return false;}return true;});};
+    window.addEventListener('scroll',show,{passive:true});window.addEventListener('resize',show);
+  }
 })();
 </script>
 </body>

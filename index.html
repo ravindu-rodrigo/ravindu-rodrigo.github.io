@@ -12,8 +12,32 @@ body{margin:0;background:#FAFBFB}
 a{color:#0E5A6B;text-decoration:none}a:hover{color:#083B47;text-decoration:underline}
 h2{font-family:'Source Serif 4',Georgia,serif}
 p,li{text-align:justify;hyphens:auto}
+/*A*/.pc{transition:transform .2s ease,box-shadow .2s ease}.pc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(16,24,40,.08)}
+.ar{display:inline-block;transition:transform .2s ease}.pc:hover .ar{transform:translateX(5px)}
+.bt{transition:transform .15s ease,box-shadow .15s ease}.bt:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(16,24,40,.12);text-decoration:none}
+.mini *{animation-duration:6s;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-delay:-5.4s;animation-play-state:paused}
+.pc:hover .mini *{animation-play-state:running}
+.mA{animation-name:mA}.mB{animation-name:mB}.mC{animation-name:mC}.mR{animation-name:mR}.mL{animation-name:mL}.mT{animation-name:mT}
+@keyframes mA{0%{opacity:0}8%,92%{opacity:1}100%{opacity:0}}
+@keyframes mB{0%,33%{opacity:0}41%,92%{opacity:1}100%{opacity:0}}
+@keyframes mC{0%,66%{opacity:0}74%,92%{opacity:1}100%{opacity:0}}
+@keyframes mR{0%{opacity:0;transform:translateX(0)}6%{opacity:1;transform:translateX(0)}38%,92%{opacity:1;transform:translateX(34px)}100%{opacity:0;transform:translateX(34px)}}
+@keyframes mL{0%,44%{opacity:0;transform:translateX(0)}50%{opacity:1;transform:translateX(0)}82%,92%{opacity:1;transform:translateX(-34px)}100%{opacity:0;transform:translateX(-34px)}}
+@keyframes mT{0%,4%{transform:translate(0,0)}30%,34%{transform:translate(45px,-34px)}60%,64%{transform:translate(92px,2px)}92%,100%{transform:translate(0,0)}}
+.fc{animation-duration:12.5s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.fc1{animation-name:fc1}.fc2{animation-name:fc2}.fc3{animation-name:fc3}.fc4{animation-name:fc4}.fc5{animation-name:fc5}
+@keyframes fc1{0%,17%{color:#1B1F24}20%,97%{color:#808D92}100%{color:#1B1F24}}
+@keyframes fc2{0%,17%{color:#808D92}20%,37%{color:#1B1F24}40%,100%{color:#808D92}}
+@keyframes fc3{0%,37%{color:#808D92}40%,57%{color:#1B1F24}60%,100%{color:#808D92}}
+@keyframes fc4{0%,57%{color:#808D92}60%,77%{color:#1B1F24}80%,100%{color:#808D92}}
+@keyframes fc5{0%,77%{color:#808D92}80%,97%{color:#1B1F24}100%{color:#808D92}}
+.hbA{animation:hbA 19s ease-in-out infinite alternate}.hbB{animation:hbB 26s ease-in-out infinite alternate}
+@keyframes hbA{from{transform:translate(0,0)}to{transform:translate(18px,-12px)}}
+@keyframes hbB{from{transform:translate(0,0)}to{transform:translate(-16px,14px)}}
+@media (max-width:700px){.hbA,.hbB{display:none}}
+@media (prefers-reduced-motion: reduce){.pc,.ar,.bt{transition:none}.pc:hover,.bt:hover,.pc:hover .ar{transform:none}.mini *,.fc,.hbA,.hbB{animation:none!important}}/*Z*/
 </style>
-<style>[hidden]{display:none!important}html{scroll-behavior:smooth}</style>
+<style>[hidden]{display:none!important}html{scroll-behavior:smooth}.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.js .rv.in{opacity:1;transform:none}</style>
 </head>
 <body>
 <div style="font-family: Inter, system-ui, sans-serif; color: #1B1F24; background: #FAFBFB; font-size: 16px; line-height: 1.6">
@@ -57,17 +81,18 @@ p,li{text-align:justify;hyphens:auto}
 
 <main id="top" style="max-width: 920px; margin: 0 auto; padding: 0 24px">
 
-<section style="padding: 64px 0 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
-<img src="assets/headshot.jpg" alt="Portrait of Ravindu Rodrigo" style="width: 168px; height: 168px; border-radius: 50%; object-fit: cover; object-position: 50% 40%; flex-shrink: 0; background: #E6ECED">
-<div style="flex: 999 1 420px; min-width: 0">
+<section style="padding: 64px 0 48px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; position: relative">
+<svg aria-hidden="true" viewBox="0 0 920 380" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; opacity: 0.13"><g class="hbA"><g stroke="#0E5A6B" stroke-width="1" opacity="0.5"><line x1="560" y1="40" x2="660" y2="86"></line><line x1="660" y1="86" x2="760" y2="30"></line><line x1="660" y1="86" x2="720" y2="170"></line><line x1="760" y1="30" x2="850" y2="110"></line><line x1="850" y1="110" x2="720" y2="170"></line><line x1="850" y1="110" x2="880" y2="230"></line><line x1="720" y1="170" x2="880" y2="230"></line></g><g fill="#0E5A6B"><circle cx="560" cy="40" r="3.5"></circle><circle cx="660" cy="86" r="3.5"></circle><circle cx="760" cy="30" r="3.5"></circle><circle cx="850" cy="110" r="3.5"></circle><circle cx="720" cy="170" r="3.5"></circle><circle cx="880" cy="230" r="3.5"></circle></g></g><g class="hbB"><g stroke="#0E5A6B" stroke-width="1" opacity="0.5"><line x1="40" y1="300" x2="150" y2="340"></line><line x1="150" y1="340" x2="260" y2="296"></line><line x1="60" y1="60" x2="330" y2="30"></line><line x1="610" y1="330" x2="480" y2="300"></line><line x1="260" y1="296" x2="480" y2="300"></line></g><g fill="#0E5A6B"><circle cx="40" cy="300" r="3.5"></circle><circle cx="150" cy="340" r="3.5"></circle><circle cx="260" cy="296" r="3.5"></circle><circle cx="60" cy="60" r="3.5"></circle><circle cx="330" cy="30" r="3.5"></circle><circle cx="610" cy="330" r="3.5"></circle><circle cx="480" cy="300" r="3.5"></circle></g></g></svg>
+<img src="assets/headshot.jpg" alt="Portrait of Ravindu Rodrigo" style="position: relative; z-index: 1; width: 168px; height: 168px; border-radius: 50%; object-fit: cover; object-position: 50% 40%; flex-shrink: 0; background: #E6ECED">
+<div style="flex: 999 1 420px; min-width: 0; position: relative; z-index: 1">
 <h1 style="margin: 0 0 6px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 44px; line-height: 1.15">Ravindu Rodrigo</h1>
-<p style="margin: 0 0 20px; font-size: 18px; color: #3D474C">Operations research · Stochastic optimization · Machine learning · Applied probability · Game theory</p>
+<p style="margin: 0 0 20px; font-size: 18px; color: #808D92; text-align: left; hyphens: none"><span class="fc fc1" style="color: #3D474C; white-space: nowrap">Operations research</span> · <span class="fc fc2" style="color: #3D474C; white-space: nowrap">Stochastic optimization</span> · <span class="fc fc3" style="color: #3D474C; white-space: nowrap">Machine learning</span> · <span class="fc fc4" style="color: #3D474C; white-space: nowrap">Applied probability</span> · <span class="fc fc5" style="color: #3D474C; white-space: nowrap">Game theory</span></p>
 <p style="margin: 0 0 14px">Ravindu enjoys problems where mathematical modeling meets real decisions. He is interested in operations research, stochastic optimization, machine learning, applied probability and game theory, and in the many places where these fields can be put to work. So far he has applied them to pricing in supply chains, maintenance planning, human mobility patterns and hyperspectral imaging.</p>
 <p style="margin: 0 0 22px">He joined the Ph.D. program in Supply Chain and Operations Management at Purdue University's Daniels School of Business in August 2025, where he is advised by Prof. William Haskell. He is now applying to PhD programs for Fall 2027, in search of new research interests to explore. Before Purdue, he earned a B.Sc. in Electrical and Electronic Engineering from the University of Peradeniya and a Master of Data Analytics from the University of Kelaniya, Sri Lanka.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 15px; font-weight: 500">
-<a href="assets/CV_Ravindu_Rodrigo.pdf" target="_blank" rel="noopener" style="padding: 10px 18px; border-radius: 6px; background: #0E5A6B; color: #FFFFFF; min-height: 24px">Download CV</a>
-<a href="mailto:rodrigoravindu@gmail.com" style="padding: 10px 18px; border-radius: 6px; border: 1px solid #C9D2D4; min-height: 24px">Email</a>
-<a href="https://www.linkedin.com/in/ravindu-rodrigo/" style="padding: 10px 18px; border-radius: 6px; border: 1px solid #C9D2D4; min-height: 24px">LinkedIn</a>
+<a class="bt" href="assets/CV_Ravindu_Rodrigo.pdf" target="_blank" rel="noopener" style="padding: 10px 18px; border-radius: 6px; background: #0E5A6B; color: #FFFFFF; min-height: 24px; display: inline-block">Download CV</a>
+<a class="bt" href="mailto:rodrigoravindu@gmail.com" style="padding: 10px 18px; border-radius: 6px; border: 1px solid #C9D2D4; min-height: 24px; display: inline-block">Email</a>
+<a class="bt" href="https://www.linkedin.com/in/ravindu-rodrigo/" style="padding: 10px 18px; border-radius: 6px; border: 1px solid #C9D2D4; min-height: 24px; display: inline-block">LinkedIn</a>
 </div>
 </div>
 </section>
@@ -75,52 +100,70 @@ p,li{text-align:justify;hyphens:auto}
 <section id="research" style="padding: 40px 0; border-top: 1px solid #E3E7E8">
 <h2 style="margin: 0 0 24px; font-size: 28px; font-weight: 600">Research</h2>
 <div style="display: flex; flex-direction: column; gap: 20px">
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Main research · with Prof. William Haskell · Purdue University · May 2026 – present</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="pricing-under-drift.html" style="color: #1B1F24">Sequential Pricing Decisions Under Drifting Buyer Behavior</a></h3>
 <p style="margin: 0 0 14px">A supplier has to keep pricing for a retailer whose behavior drifts over time. This project wraps an existing pricing policy in a self-tuning layer, so the supplier no longer needs to know how much the retailer drifts.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Online learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Stochastic optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
-<a href="pricing-under-drift.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="pricing-under-drift.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><path d="M8 70 V44 L26 32 L44 44 V70 Z" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></path><rect x="106" y="42" width="36" height="28" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><path d="M102 42 H146 L142 32 H106 Z" fill="#0E5A6B"></path><rect class="mR" x="48" y="38" width="22" height="13" rx="3" fill="#C7772E"></rect><rect class="mL" x="80" y="56" width="22" height="13" rx="2" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect></svg></div>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Sep 2026 – present</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="pricing-from-small-data.html" style="color: #1B1F24">Sequential Pricing Decisions from Small Data</a></h3>
 <p style="margin: 0 0 14px">The same pricing problem, now with a retailer who orders from only a few demand observations. This project studies what the supplier can learn from the growth of the orders, and judges pricing policies over a short horizon.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Statistical decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data-driven optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Applied probability</span></div>
-<a href="pricing-from-small-data.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="pricing-from-small-data.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><rect x="8" y="14" width="56" height="56" rx="6" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><circle cx="24" cy="46" r="4" fill="#C7772E"></circle><circle cx="36" cy="34" r="4" fill="#C7772E"></circle><circle cx="46" cy="50" r="4" fill="#C7772E"></circle><circle class="mB" cx="54" cy="30" r="4" fill="#9A5A22"></circle><line x1="84" y1="70" x2="142" y2="70" stroke="#4F7480" stroke-width="1.5"></line><rect class="mA" x="92" y="48" width="16" height="22" fill="#0E5A6B"></rect><rect class="mC" x="118" y="30" width="16" height="40" fill="#0E5A6B"></rect></svg></div>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project · Purdue University · Oct 2026 – present</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="aircraft-maintenance.html" style="color: #1B1F24">Aircraft Maintenance Planning from Supervisor Feedback</a></h3>
 <p style="margin: 0 0 14px">On a carrier deck, a supervisor knows which maintenance plans work but cannot write that knowledge down. This project designs a planner that learns it from the plans the supervisor rejects and ranks, and that knows when to stop asking.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Optimization</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Decision theory</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Sequential decision-making</span></div>
-<a href="aircraft-maintenance.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="aircraft-maintenance.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><rect x="26" y="26" width="26" height="36" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><path d="M32 40 h14 M32 48 h14" stroke="#CFDADD" stroke-width="2"></path><rect x="62" y="26" width="26" height="36" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><path d="M68 40 h14 M68 48 h14" stroke="#CFDADD" stroke-width="2"></path><rect x="98" y="26" width="26" height="36" rx="4" fill="#FFFFFF" stroke="#0E5A6B" stroke-width="1.5"></rect><path d="M104 40 h14 M104 48 h14" stroke="#CFDADD" stroke-width="2"></path><path class="mB" d="M66 30 L84 58 M84 30 L66 58" stroke="#B4442F" stroke-width="3.5" stroke-linecap="round"></path><g class="mC"><circle cx="111" cy="22" r="8" fill="#0E5A6B"></circle><circle cx="39" cy="22" r="8" fill="#0E5A6B"></circle><text x="111" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">1</text><text x="39" y="26" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">2</text></g></svg></div>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Conference paper · ICAC 2024 · Outstanding Paper Award</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="human-mobility.html" style="color: #1B1F24">Human Mobility Patterns from GPS Traces</a></h3>
 <p style="margin: 0 0 14px">This study reads daily routines from the GPS traces of 100 people in Kandy, Sri Lanka, to make agent-based models more realistic.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Unsupervised machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Spatial data analysis</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Agent-based modelling</span></div>
-<a href="human-mobility.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="human-mobility.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><path d="M26 60 L71 26 L118 62 Z" fill="none" stroke="#E4EEF0" stroke-width="7" stroke-linejoin="round"></path><circle cx="22" cy="56" r="3" fill="#C7772E"></circle><circle cx="30" cy="63" r="3" fill="#C7772E"></circle><circle cx="68" cy="22" r="3" fill="#C7772E"></circle><circle cx="75" cy="30" r="3" fill="#C7772E"></circle><circle cx="114" cy="58" r="3" fill="#C7772E"></circle><circle cx="122" cy="65" r="3" fill="#C7772E"></circle><circle cx="46" cy="44" r="3" fill="#C7772E"></circle><circle cx="94" cy="44" r="3" fill="#C7772E"></circle><circle cx="72" cy="61" r="3" fill="#C7772E"></circle><g class="mC" fill="none" stroke="#0E5A6B" stroke-width="1.5" stroke-dasharray="4 3"><circle cx="26" cy="60" r="13"></circle><circle cx="71" cy="26" r="13"></circle><circle cx="118" cy="62" r="13"></circle></g><circle class="mT" cx="26" cy="60" r="5.5" fill="#0E5A6B" stroke="#FFFFFF" stroke-width="1.5"></circle></svg></div>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Conference paper · MERCon 2024 · Best Paper Award, Mining and Earth Resources Engineering track</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="hyperspectral.html" style="color: #1B1F24">Hyperspectral Endmember Extraction for Lithological Mapping</a></h3>
 <p style="margin: 0 0 14px">This study compares deep-learning and classical methods for extracting endmembers from hyperspectral images, and checks the resulting mineral maps against XRD results.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Signal processing</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Remote sensing</span></div>
-<a href="hyperspectral.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="hyperspectral.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><rect x="12" y="52" width="21" height="20" fill="#C9D3CC" stroke="#FFFFFF" stroke-width="1"></rect><rect x="33" y="52" width="21" height="20" fill="#B7C4BB" stroke="#FFFFFF" stroke-width="1"></rect><rect x="54" y="52" width="21" height="20" fill="#D6DCD2" stroke="#FFFFFF" stroke-width="1"></rect><rect x="75" y="52" width="21" height="20" fill="#BFC9BE" stroke="#FFFFFF" stroke-width="1"></rect><rect x="96" y="52" width="21" height="20" fill="#CBD4C6" stroke="#FFFFFF" stroke-width="1"></rect><rect x="117" y="52" width="21" height="20" fill="#B3C0B6" stroke="#FFFFFF" stroke-width="1"></rect><g class="mC"><rect x="12" y="52" width="21" height="20" fill="#0E5A6B" stroke="#FFFFFF" stroke-width="1"></rect><rect x="33" y="52" width="21" height="20" fill="#C7772E" stroke="#FFFFFF" stroke-width="1"></rect><rect x="54" y="52" width="21" height="20" fill="#C7772E" stroke="#FFFFFF" stroke-width="1"></rect><rect x="75" y="52" width="21" height="20" fill="#7A8B3A" stroke="#FFFFFF" stroke-width="1"></rect><rect x="96" y="52" width="21" height="20" fill="#0E5A6B" stroke="#FFFFFF" stroke-width="1"></rect><rect x="117" y="52" width="21" height="20" fill="#7A8B3A" stroke="#FFFFFF" stroke-width="1"></rect></g><g class="mB" fill="none" stroke-width="2"><path d="M14 40 C40 10 70 44 136 36" stroke="#0E5A6B"></path><path d="M14 30 C50 44 90 8 136 22" stroke="#C7772E"></path><path d="M14 22 C60 22 90 42 136 12" stroke="#7A8B3A"></path></g></svg></div>
 </article>
 
-<article style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px">
+<article class="pc" style="background: #FFFFFF; border: 1px solid #E3E7E8; border-radius: 10px; padding: 24px 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px">
+<div style="flex: 999 1 420px; min-width: 0">
 <p style="margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0E5A6B">Course project, Text Analytics · University of Kelaniya · Jan 2025 – Apr 2025</p>
 <h3 style="margin: 0 0 10px; font-size: 19px; font-weight: 600; line-height: 1.35"><a href="smartphone-reviews.html" style="color: #1B1F24">Sentiment and Topic Analysis of Smartphone Reviews</a></h3>
 <p style="margin: 0 0 14px">This project analyzes more than 165,000 smartphone reviews to see how buyers feel about individual features, such as battery life, camera and price.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px"><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Natural language processing</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Machine learning</span><span style="display: inline-block; padding: 4px 12px; border-radius: 999px; background: #0E5A6B; color: #FFFFFF; font-size: 13px; font-weight: 600; line-height: 1.5">Data analytics</span></div>
-<a href="smartphone-reviews.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview →</a>
+<a href="smartphone-reviews.html" style="font-size: 15px; font-weight: 500; display: inline-block; padding: 6px 0">Read the overview <span class="ar">→</span></a>
+</div>
+<div class="mini" aria-hidden="true" style="flex: 0 0 150px; background: #F1F5F6; border-radius: 10px; padding: 6px"><svg viewBox="0 0 150 84" style="display: block; width: 150px; height: auto; font-family: Inter, system-ui, sans-serif"><rect x="8" y="14" width="70" height="46" rx="8" fill="#FFFFFF" stroke="#4F7480" stroke-width="1.5"></rect><path d="M18 34 h34 M18 46 h40" stroke="#B9C7CB" stroke-width="4" stroke-linecap="round"></path><g class="mB"><circle cx="68" cy="34" r="6" fill="#0E5A6B"></circle><circle cx="68" cy="46" r="6" fill="#C7772E"></circle></g><g class="mC"><rect x="92" y="20" width="18" height="9" rx="2" fill="#0E5A6B"></rect><rect x="110" y="20" width="32" height="9" rx="2" fill="#C7772E"></rect><rect x="92" y="36" width="36" height="9" rx="2" fill="#0E5A6B"></rect><rect x="128" y="36" width="14" height="9" rx="2" fill="#C7772E"></rect><rect x="92" y="52" width="27" height="9" rx="2" fill="#0E5A6B"></rect><rect x="119" y="52" width="23" height="9" rx="2" fill="#C7772E"></rect></g></svg></div>
 </article>
 </div>
 </section>
@@ -179,6 +222,14 @@ p,li{text-align:justify;hyphens:auto}
   btns.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var m=document.getElementById(b.dataset.menu);var open=m.hidden;closeAll();if(open){m.hidden=false;b.setAttribute('aria-expanded','true');}});});
   document.addEventListener('click',closeAll);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var calm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!calm){
+    document.documentElement.classList.add('js');
+    var rv=[];
+    document.querySelectorAll('main > section, main figure').forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight)return;el.classList.add('rv');rv.push(el);});
+    var show=function(){rv=rv.filter(function(el){if(el.getBoundingClientRect().top<window.innerHeight*0.94){el.classList.add('in');return false;}return true;});};
+    window.addEventListener('scroll',show,{passive:true});window.addEventListener('resize',show);
+  }
 })();
 </script>
 </body>
